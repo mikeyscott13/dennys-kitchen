@@ -1,0 +1,6028 @@
+{
+"recipes": [
+{
+"id": "cheese-puffs",
+"t": "Cheese Puffs",
+"c": "Appetizers and dips",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Frosting",
+[
+"2 tablespoons chopped cheese (fine)",
+"1 tablespoon salad dressing"
+]
+],
+[
+"For the puffs",
+[
+"Meat",
+"Tomato",
+"Bread"
+]
+]
+],
+"steps": [
+"Trim meat to fit the bread. Slice tomato.",
+"Toast bread - under broiler. Place meat on untoasted side. Tomato on top. Frost. Broil."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6397"
+],
+"alt": "Cheese Puffs",
+"copies": [],
+"see": [],
+"th": [
+6,
+3
+]
+},
+{
+"id": "crab-rangoon-dip",
+"t": "Crab Rangoon Dip",
+"c": "Appetizers and dips",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"4 green onions",
+"2 (8-ounce) cream cheese",
+"2 (6-ounce) crab meat (fancy or imitation crab)",
+"3 tablespoons powdered sugar",
+"1½ teaspoons Worcestershire sauce",
+"¼ teaspoon garlic powder",
+"1 teaspoon lemon juice",
+"½ cup sour cream"
+]
+]
+],
+"steps": [
+"Soften cream cheese in microwave for 30 seconds. Add all the ingredients. Pour dip into a casserole dish. Bake 30 minutes at 350° or until dip is hot and bubbly."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6429"
+],
+"alt": "Crab Rangoon Dip",
+"copies": [],
+"see": [
+"wonton-chips"
+],
+"th": [
+4,
+5
+]
+},
+{
+"id": "dipping-sauce",
+"t": "Dipping Sauce",
+"c": "Appetizers and dips",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 cup mayonnaise",
+"2 tablespoons Ranch dressing",
+"¼ cup horseradich sauce",
+"¼ - ⅛ cup buttermilk",
+"Garlic salt",
+"Pepper",
+"3 or 4 tablespoons dill weed",
+"Some sour cream - big spoon",
+"2 tablespoons ketchup"
+]
+]
+],
+"steps": [],
+"notes": [
+"The sour cream and ketchup are added in a different pen. No mixing steps on the page."
+],
+"check": [],
+"photos": [
+"6466"
+],
+"alt": "Dipping Sauce",
+"copies": [],
+"see": [
+"fried-green-tomatoes"
+],
+"th": [
+3,
+8
+]
+},
+{
+"id": "fruit-dip",
+"t": "Fruit Dip",
+"c": "Appetizers and dips",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 (8-ounce) Philadelphia Cream Cheese (soft)",
+"1 small jar Marshmallow Whip",
+"1 can crushed pineapple"
+]
+]
+],
+"steps": [
+"Mix first 2 together until smooth, add pineapple juice until it's how you want."
+],
+"notes": [
+"Same sheet as Heavenly Dirt. photo 6433 is the full view."
+],
+"check": [],
+"photos": [
+"6433",
+"6432"
+],
+"alt": "Fruit Dip",
+"copies": [],
+"see": [
+"heavenly-dirt",
+"rosa-marina-salad"
+],
+"th": [
+8,
+5
+]
+},
+{
+"id": "garden-pizza",
+"t": "Garden Pizza",
+"c": "Appetizers and dips",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 packages cresent rolls",
+"2 (8-ounce) cream cheese",
+"1 cup Hellmans mayonaise",
+"1 package Hidden Valley Ranch mix",
+"1 cup peppers",
+"1 cup brocolli",
+"1 cup cauliflower",
+"1 cup grated carrots",
+"1 cup grated cheddar cheese"
+]
+]
+],
+"steps": [
+"Pat [rolls] onto cookie sheet - seal seams. Bake 10 minutes 350°. Cool.",
+"Mix cream cheese, mayonaise, Ranch mix. Spread on rolls.",
+"Cut up vegetables and put on top of mixture."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6447"
+],
+"alt": "Garden Pizza",
+"copies": [],
+"see": [],
+"th": [
+9,
+6
+]
+},
+{
+"id": "sauerkraut-balls",
+"t": "Sauerkraut Balls",
+"c": "Appetizers and dips",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 pound mild sausage",
+"1 onion chopped",
+"1 pound sour kraut drained",
+"Mustard",
+"1 (8-ounce) cream cheese",
+"Bread crumbs",
+"Egg, for dipping"
+]
+]
+],
+"steps": [
+"Fry onion and sausage together and drain and cool. Break sausage apart. Add mustard and kraut and cream cheese. Mix well and refrigerate 6 hours.",
+"Roll into balls. Dip into egg and then bread crumbs - deep fry till golden brown."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6443"
+],
+"alt": "Sour Kraut Balls Sauerkraut Balls",
+"copies": [],
+"see": [],
+"th": [
+5,
+6
+]
+},
+{
+"id": "shrimp-and-pea-shao-mai",
+"t": "Shrimp and Pea Shao Mai",
+"c": "Appetizers and dips",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Dipping Sauce",
+[
+"½ cup low sodium soy sauce",
+"2 tablespoons seasoned rice vinegar",
+"2 tablespoons minced green onion",
+"1 tablespoon minced garlic",
+"1 tablespoon minced peeled fresh ginger",
+"1 tablespoon sesame oil",
+"¼ teaspoon dried crush red pepper"
+]
+],
+[
+"Shao Mai",
+[
+"¾ cup frozen petite green peas, thawed",
+"¾ pound of uncook shrimp, peeled and deveined",
+"2 egg whites",
+"2 tablespoons soy sauce",
+"1 tablespoon minced fresh ginger",
+"1 teaspoon sesame oil",
+"¼ teaspoon salt",
+"¼ teaspoon pepper",
+"⅛ teaspoon dried crush red pepper",
+"¼ cup finely chopped green onion",
+"28 gyoza wrappers or won ton wrappers"
+]
+]
+],
+"steps": [
+"Sauce: whisk together.",
+"Puree shrimp in processor. Add 1 egg white and next 6 ingredients. Process just till blended using on/off turns. Stir in peas and geen onions.",
+"Lightly beat other egg white - brush wrapper, place 1 tablespoon meat in and form a pouch leaving top of filling exposed.",
+"Steam about 10 minutes.",
+"Can be made 8 hours in advance. Refrigerate on wax paper."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6491"
+],
+"alt": "Shrimp & Pea Shao Mai",
+"copies": [],
+"see": [],
+"th": [
+1,
+10
+]
+},
+{
+"id": "tuna-dip-for-crackers-or-chips",
+"t": "Tuna Dip for Crackers or Chips",
+"c": "Appetizers and dips",
+"frm": "Jamie",
+"makes": "",
+"ing": [
+[
+"",
+[
+"6 ounces drained tuna",
+"½ small onion - chopped",
+"6-8 green olives - chopped or sliced",
+"4 heaping tablespoon mayonnaise",
+"2 capfuls real-lemon juice",
+"Salt and pepper",
+"Mustard",
+"Shredded cheese"
+]
+]
+],
+"steps": [
+"Squirt mustard around the dish one time. Mix altogether. Sprinkle with shredded cheese."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6396"
+],
+"alt": "Tuna Dip for Crackers or Chips",
+"copies": [],
+"see": [],
+"th": [
+5,
+3
+]
+},
+{
+"id": "wonton-chips",
+"t": "Wonton Chips",
+"c": "Appetizers and dips",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"32 wonton wrappers",
+"Vegetable oil (in a kitchen spritzer)"
+]
+]
+],
+"steps": [
+"Cut wontons in half on the diagonal.",
+"Spray wontons lightly with oil.",
+"Lay wontons on a cookie sheet in single layer.",
+"Bake 375° 4-6 minutes or just until golden brown. Watch closely as they burn easily.",
+"Remove from cookie sheet and allow to cool on plate layered [with] paper towel."
+],
+"notes": [
+"On the same page as Crab Rangoon Dip."
+],
+"check": [],
+"photos": [
+"6429"
+],
+"alt": "Wonton Chips",
+"copies": [],
+"see": [
+"crab-rangoon-dip"
+],
+"th": [
+4,
+5
+]
+},
+{
+"id": "zucchini-appetizer",
+"t": "Zucchini Appetizer",
+"c": "Appetizers and dips",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"5 cups zucchinni",
+"1½ cups of Bisquick",
+"¾ cup chopped onion",
+"¾ cup Parmeasan cheeze",
+"3 tablespoons chopped parsley",
+"1 teaspoon salt",
+"¾ teaspoon garlic salt",
+"¾ teaspoon orenagno",
+"Dash of pepper",
+"¾ cup oil",
+"6 eggs slightly beaten"
+]
+]
+],
+"steps": [
+"Mix together and spread in pan. Bake golden brown 35 to 45 minutes 350°. 9 x 13 cake pan greased."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6440"
+],
+"alt": "Zucchini Appetizer Zucchinni Appettizer",
+"copies": [],
+"see": [],
+"th": [
+2,
+6
+]
+},
+{
+"id": "clam-chowder",
+"t": "Clam Chowder",
+"c": "Soups",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 cans chicken broth - 46 ounces",
+"6 cans chopped clams",
+"6 potatoes, cubed",
+"1 potato, whole",
+"4 carrots (a small square is drawn beside it: cubed)",
+"1 minced onion, medium",
+"4 cans evaporated milk",
+"Salt and pepper",
+"3 tablespoons corn starch"
+]
+]
+],
+"steps": [
+"Combine chicken broth and clams. (Heat)",
+"Add onion, carrots and potatoes. Simmer 45 minutes. Salt and pepper to taste. Cool and refrigerate.",
+"Sunday morning: Heat broth, add milk.",
+"Take whole potato, cup of the broth, 3 tablespoons corn starch. (Blend). Pour into soup. Stir until thickened."
+],
+"notes": [
+"Serve with love and care - compliments I'm sure will be there!",
+"A famous Polish dish"
+],
+"check": [],
+"photos": [
+"6431"
+],
+"alt": "Clam Chowder",
+"copies": [],
+"see": [],
+"th": [
+6,
+5
+]
+},
+{
+"id": "dens-tomato-basil-soup",
+"t": "Den's Tomato Basil Soup",
+"c": "Soups",
+"frm": "Den",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 pan tomatoes",
+"3 onions",
+"Fresh basil",
+"¾ cup sugar",
+"½ cup flour",
+"⅛ cup salt - may be less because of celery salt",
+"½ teaspoon pepper",
+"2 teaspoons celery salt",
+"½ cup butter"
+]
+]
+],
+"steps": [
+"[Tomatoes, onions, basil:] cook until soft. Put through a food mill or tomatoe juicer.",
+"Melt butter and wisk in dry ingredients. Slowly add some tomatoe juice to mix and cream. Add to the rest of juice.",
+"Bring to a boil and pour into hot jars and cap.",
+"I pressure seal mine just to make sure they seal."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6486"
+],
+"alt": "Den's Tomato Basil Soup",
+"copies": [
+"tomato-soup"
+],
+"safe": [
+"Home canning guidance has changed since this was written. Soup thickened with flour and butter is not considered safe to can. Refrigerate or freeze it instead.",
+"https://extension.psu.edu/foods-that-are-not-safe-to-can"
+],
+"see": [],
+"th": [
+9,
+9
+]
+},
+{
+"id": "hearty-winter-soup",
+"t": "Hearty Winter Soup",
+"c": "Soups",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1½ cups water",
+"1 cup cubed potatoes",
+"½ cup carrot slices",
+"½ cup celery slices",
+"¾ pound Velveeta, cubed",
+"1 cup cubed ham",
+"Dash of pepper"
+]
+]
+],
+"steps": [
+"Bring water, potatoes, carrots and celery to a boil; reduce heat. Simmer 10 minutes or until vegetable are tender.",
+"Add remaining ingredients, cook, stirring occasionally, until process cheese is melted."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6368",
+"6369"
+],
+"alt": "Hearty Winter Soup",
+"copies": [],
+"see": [],
+"th": [
+0,
+2
+]
+},
+{
+"id": "shenango-inn-potato-soup",
+"t": "Shenango Inn Potato Soup",
+"c": "Soups",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"4 medium potatoes - cut into cubes",
+"1 cup celery - chopped",
+"½ cup onion",
+"1 carrot, diced",
+"2 teaspoons salt",
+"2 tablespoons butter (add last)"
+]
+],
+[
+"Add",
+[
+"1 quart milk, scalded",
+"2 tablespoons parsley, chopped",
+"Salt and pepper to taste",
+"1 can College Inn chicken broth"
+]
+],
+[
+"Dough",
+[
+"2 eggs",
+"2 tablespoons cold water",
+"Pinch salt",
+"Flour"
+]
+]
+],
+"steps": [
+"[Potatoes, celery, onion, carrot, salt:] add water to cover and cook till tender. Add butter.",
+"Stir together, adding just enough flour to make soft dough."
+],
+"notes": [
+"The last line, \"Place dough on a flat\", is crossed out, so the card stops before saying how the dough goes into the soup."
+],
+"check": [
+"The dough instructions stop at a crossed-out line. Do you know how she added the dough (dropped, cut)?"
+],
+"photos": [
+"6340"
+],
+"alt": "Shenago Inn Potatoe Soup Shenango Inn Potato Soup (\"Shenago\")",
+"copies": [],
+"see": [],
+"th": [
+5,
+0
+]
+},
+{
+"id": "tomato-soup",
+"t": "Tomato Soup",
+"c": "Soups",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 pan tomatoes",
+"3 onions",
+"Fresh basil",
+"¾ cup sugar",
+"½ cup flour",
+"⅛ cup salt",
+"½ teaspoon pepper",
+"2 teaspoons celery salt",
+"½ cup butter"
+]
+]
+],
+"steps": [
+"[Tomatoes, onions, basil:] cook until soft.",
+"Melt butter and wisk in dry ingrediets. Slowly add back in tomato juice after it has been run through the food mill.",
+"Bring to a boil and pour in hot jars and cap."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6343",
+"6344"
+],
+"alt": "Tomato Soup",
+"copies": [
+"dens-tomato-basil-soup"
+],
+"safe": [
+"Home canning guidance has changed since this was written. Soup thickened with flour and butter is not considered safe to can. Refrigerate or freeze it instead.",
+"https://extension.psu.edu/foods-that-are-not-safe-to-can"
+],
+"see": [],
+"th": [
+8,
+0
+]
+},
+{
+"id": "wedding-soup",
+"t": "Wedding Soup",
+"c": "Soups",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Day I",
+[
+"Chicken breasts",
+"2 cups celery",
+"2 cups carrots"
+]
+],
+[
+"Meat balls",
+[
+"Ground beef, pork (optional)",
+"1 handful of Italian bread crumbs [and] 1 handful of parmasean cheese for 1 pound of meat",
+"1 egg per pound",
+"Salt and pepper"
+]
+],
+[
+"Croutons",
+[
+"1 dozen eggs",
+"Parmasean cheese"
+]
+],
+[
+"Day II",
+[
+"Broth"
+]
+]
+],
+"steps": [
+"Chicken breasts - cook, cool and cut up. Refrigerate.",
+"Cook 2 cups celery separate - drain and refrigerate.",
+"Cook 2 cups carrots seperate - drain, refrigerate.",
+"Roll in small balls, cookie sheet and bake 350°.",
+"Add enough parmasean cheese to make like cake batter consistancy. Bake in Pam sprayed cookie sheet 350° till shiney on top.",
+"Heat broth. Add chicken, meat balls, vegetables.",
+"Cut croutons up in small squares. Put in bowl then serve soup over croutons."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6430"
+],
+"alt": "Wedding Soup",
+"copies": [],
+"see": [],
+"th": [
+5,
+5
+]
+},
+{
+"id": "won-ton-soup",
+"t": "Won Ton Soup",
+"c": "Soups",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"Cabbage",
+"Onion (green onions)",
+"Hamburge[r]",
+"Soy sauce",
+"MSG",
+"Sesame oil",
+"Black pepper",
+"Galic"
+]
+]
+],
+"steps": [
+"Cook cabbage. Chop onion (green onions).",
+"Mix togeher and fill won ton skins."
+],
+"notes": [
+"The card gives no amounts and no broth."
+],
+"check": [],
+"photos": [
+"6372"
+],
+"alt": "Won Ton Soup",
+"copies": [],
+"see": [],
+"th": [
+2,
+2
+]
+},
+{
+"id": "bacon-vinaigrette-with-spinach-and-shrimp-salad",
+"t": "Bacon Vinaigrette with Spinach and Shrimp Salad",
+"c": "Salads and dressings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Bacon Vinaigrette",
+[
+"½ cup light olive oil",
+"¼ cup finely chopped bacon",
+"¼ cup red wine vinegar",
+"½ teaspoon cornstarch",
+"1½ teaspoons Grey Poupon Dijon mustard",
+"¼ teaspoon salt",
+"¼ teaspoon course grand [ground] black pepper",
+"¼ cup sugar (margin note, with \"Sugar?\" at the top of the page)",
+"¼ teaspoon liquid hickory smoke (margin note, written twice)"
+]
+],
+[
+"Salad",
+[
+"16 cups spinach",
+"¼ cup sliced almonds",
+"½ cup tomatoe",
+"½ cup red onion",
+"¼ cup sliced roasted red pepper"
+]
+],
+[
+"Shrimp",
+[
+"1 teaspoon course black pepper",
+"½ teaspoon salt and garlic powder",
+"¼ teaspoon paprika, ground sage (rubbed)",
+"¼ teaspoon sugar"
+]
+]
+],
+"steps": [
+"Combine bacon with ¼ cup oil in a small saucepan. Place the pan over medium heat and when it begins to bubble set your timer 1 minute. Let cool 3-4 minutes.",
+"Dissolve cornstarch in the vinegar and whisk the mixture into the oil and bacon along with sugar and rest of ingredients.",
+"Drizzle the remaining oil while whisking. Cover and chill."
+],
+"notes": [
+"The salad and shrimp parts are ingredient lists only, with no amount of shrimp."
+],
+"check": [],
+"photos": [
+"6446"
+],
+"alt": "Bacon Vinaigrette with Spinach Salad & Shrimp Bacon Vinaigrette with Spinach & Shrimp Salad",
+"copies": [],
+"see": [],
+"th": [
+8,
+6
+]
+},
+{
+"id": "blt-pasta-salad",
+"t": "BLT Pasta Salad",
+"c": "Salads and dressings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"10 sliced of bacon - cooked and crumbled",
+"12-ounce bag pasta - cooked",
+"Cherry tomatoes",
+"½ avocado",
+"1 cup cheddar cheese",
+"⅓ cup red onion",
+"1 cup lettuce - optional"
+]
+],
+[
+"Dressing",
+[
+"½ cup mayonnaise",
+"¾ cup ranch",
+"1 tablespoon bacon grease"
+]
+]
+],
+"steps": [],
+"notes": [],
+"check": [],
+"photos": [
+"6377"
+],
+"alt": "BLT Pasta Salad",
+"copies": [],
+"see": [],
+"th": [
+5,
+2
+]
+},
+{
+"id": "broccoli-salad-nancys",
+"t": "Broccoli Salad (Nancy's)",
+"c": "Salads and dressings",
+"frm": "Nancy Hoffstetter",
+"makes": "",
+"ing": [
+[
+"",
+[
+"Fresh broccoli cut in flowerette pieces",
+"½ cup raisins soaked 5 minutes in warm water",
+"Bacon fried crisp - then crumble",
+"Red onion"
+]
+],
+[
+"Dressing",
+[
+"¾ cup salad dressing (Miracle Whip)",
+"¼ cup sugar",
+"1 tablespoon apple cider vinegar"
+]
+]
+],
+"steps": [
+"Mix all together. Add dressing."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6406"
+],
+"alt": "Broccoli Salad",
+"copies": [],
+"see": [
+"broccoli-salad-with-sunflower-seeds"
+],
+"th": [
+1,
+4
+]
+},
+{
+"id": "broccoli-salad-with-sunflower-seeds",
+"t": "Broccoli Salad (with sunflower seeds)",
+"c": "Salads and dressings",
+"frm": "",
+"makes": "Serves 4 to 6 people",
+"ing": [
+[
+"",
+[
+"1 big bunch of broccoli, cut into bites",
+"10 to 12 slices of bacon, broken up (or you can use bacon bits in jar)",
+"1 cup sunflower seed meats (optional)",
+"1 cup raisins",
+"1 sweet red onion"
+]
+],
+[
+"Dressing",
+[
+"1 cup Hellmann's mayonnaise",
+"¼ cup cider vinegar",
+"¼ cup sugar",
+"2 tablespoons lemon juice"
+]
+]
+],
+"steps": [
+"Mix the salad ingredients in a large serving bowl and allow to cool in refrigerator.",
+"Mix together dressing ingredients in jar and shake well. Pour over salad right before serving."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6468"
+],
+"alt": "Broccoli Salad",
+"copies": [],
+"see": [
+"broccoli-salad-nancys"
+],
+"th": [
+5,
+8
+]
+},
+{
+"id": "crunchy-cabbage-salad",
+"t": "Crunchy Cabbage Salad",
+"c": "Salads and dressings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Dressing",
+[
+"Flavor packet from noodle mix (see below)",
+"2 tablespoons sugar",
+"3 tablespoons - vinegar",
+"⅓ - ½ cup oil",
+"½ teaspoon pepper"
+]
+],
+[
+"Salad",
+[
+"2 tablespoons sesame seeds",
+"½ cup slivered almonds",
+"½ large head cabbage shredded (about 5 cups)",
+"4 green onions - chopped",
+"1 package 3-ounce Oriental Ramen style noodles chicken flavor or Oodles of Noodles"
+]
+]
+],
+"steps": [
+"Make dressing early in day by combining all ingredients. Mix well. Refrigerate.",
+"Toast sesame seeds and almonds in 350° oven for about 15 minutes or until golden. Set aside.",
+"Combine shredded cabbage, onions, and uncooked noodles (which have been broken in pieces by hand). Mix lightly.",
+"Before serving, add dressing and seeds/nuts - toss lightly, serve immediately."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6462"
+],
+"alt": "Crunchy Cabbage Salad",
+"copies": [],
+"see": [],
+"th": [
+11,
+7
+]
+},
+{
+"id": "ham-salad",
+"t": "Ham Salad",
+"c": "Salads and dressings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 cups ground ham",
+"1 large dill pickle, chopped",
+"¾ cup Miracle Whip",
+"½ teaspoon minced onion",
+"½ cup chopped celery"
+]
+]
+],
+"steps": [],
+"notes": [
+"Ingredients only. The torn top edge shows part of an unrelated line (\"...ble and chairs\")."
+],
+"check": [],
+"photos": [
+"6435"
+],
+"alt": "Ham Salad",
+"copies": [],
+"see": [],
+"th": [
+10,
+5
+]
+},
+{
+"id": "mandarin-chicken-salad-with-sesame-dressing",
+"t": "Mandarin Chicken Salad with Sesame Dressing",
+"c": "Salads and dressings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Sesame Dressing",
+[
+"½ cup corn syrup",
+"3 tablespoons white vinegar",
+"2 tablespoons pineapple juice",
+"4 teaspoons sugar",
+"1 tablespoon brown sugar",
+"1 tablespoon rice wine vinegar",
+"1 tablespoon soy sauce",
+"1 teaspoon sesame oil",
+"¼ teaspoon ground mustard",
+"¼ teaspoon ground ginger",
+"⅛ teaspoon salt",
+"⅛ teaspoon paprika",
+"Dash garlic powder",
+"Dash black pepper",
+"½ cup vegetable oil",
+"½ teaspoon sesame seeds"
+]
+],
+[
+"Salad",
+[
+"4 chicken breast (on grill)",
+"1 head iceberg (chop)",
+"4 cup Romaine (chop)",
+"1 cup madarins [mandarins]",
+"1 cup rice noodles",
+"1 cup roasted sliced almonds or cashews",
+"Optional: green onions, cucumbers, pineapple, cheese"
+]
+]
+],
+"steps": [
+"[Dressing:] Combine all ingredients except vegetable oil and sesame seeds in a blender on high speed. Slowly add oil to mixture, add seeds. Pour into cruet and chill."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6458"
+],
+"alt": "Mandarin Chicken Salad Mandarin Chicken Salad with Sesame Dressing",
+"copies": [],
+"see": [],
+"th": [
+7,
+7
+]
+},
+{
+"id": "mustard-dressing",
+"t": "Mustard Dressing",
+"c": "Salads and dressings",
+"frm": "Sharina",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 cups oil",
+"1 cup cider vinagar",
+"1 cup sugar",
+"2 tablespoons mustard",
+"2 dash Worchester sauce",
+"Salt and pepper"
+]
+]
+],
+"steps": [],
+"notes": [
+"No mixing steps on the page."
+],
+"check": [],
+"photos": [
+"6457"
+],
+"alt": "Mustard Dressing",
+"copies": [],
+"see": [],
+"th": [
+6,
+7
+]
+},
+{
+"id": "rosa-marina-salad",
+"t": "Rosa Marina Salad",
+"c": "Salads and dressings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"¾ cup sugar",
+"2 eggs",
+"2 tablespoons flour",
+"1 box rosa macaroni",
+"2 cans chunk pineapple",
+"1 can mandarin oranges",
+"1 large jar maraschino cherries",
+"1 medium Cool Whip"
+]
+]
+],
+"steps": [
+"Cook macaroni. Combine pineapple juice with first 3 ingredients. Cook over low heat till thick. Cool and mix with macaroni.",
+"Refrigerate overnight. In morning add drained cut up fruit. And add Cool Whip into mixture. Decorate with cherries. Refrigerate."
+],
+"notes": [
+"Looks like the same sheet as Heavenly Dirt and Fruit Dip.",
+"The card says \"first 4 ingredients\", but the 4th is the macaroni. Mike confirmed it means the first 3."
+],
+"check": [],
+"photos": [
+"6434"
+],
+"alt": "Rosa Marina Salad",
+"copies": [],
+"see": [
+"heavenly-dirt"
+],
+"th": [
+9,
+5
+]
+},
+{
+"id": "sandis-chicken-salad",
+"t": "Sandi's Chicken Salad",
+"c": "Salads and dressings",
+"frm": "Sandi",
+"makes": "",
+"ing": [
+[
+"",
+[
+"Chicken",
+"2 packages frozen peas",
+"Onion - frozen chopped onion, Ore Ida",
+"Celery",
+"Miracle Whip",
+"Marzetti's slaw dressing",
+"Salt"
+]
+]
+],
+"steps": [
+"Cook and cool [peas]."
+],
+"notes": [
+"\"6-8 eggs\" and \"Carrots shredded\" are both crossed out. No other amounts are given."
+],
+"check": [],
+"photos": [
+"6403"
+],
+"alt": "Sandi's Chicken Salad",
+"copies": [],
+"see": [],
+"th": [
+10,
+3
+]
+},
+{
+"id": "seven-layer-salad",
+"t": "Seven Layer Salad",
+"c": "Salads and dressings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"½ head lettuce - shredded",
+"½ cup coarsley chopped celery",
+"1 can water chestnuts or ½ cup red or green peppers",
+"¾ cup coarsley chopped onion",
+"½ package (10 ounces) frozen green peas - cooked, drained",
+"1 cup mayonnaise",
+"1 tablespoon sugar",
+"1½ cup coarsley shredded cheddar cheese",
+"4 strips crisp-cooked and chopped bacon"
+]
+]
+],
+"steps": [
+"In large salad bowl layer first 5 ingredients.",
+"Spread mayonnaise evenly over peas. Sprinkle with sugar, then cheese.",
+"Cover and refrigerate at least 4 hours or over night. Sprinkle with bacon just before serving."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6353",
+"6354"
+],
+"alt": "Seven Layer Salad",
+"copies": [],
+"see": [],
+"th": [
+2,
+1
+]
+},
+{
+"id": "spinach-salad",
+"t": "Spinach Salad",
+"c": "Salads and dressings",
+"frm": "Grandma Val",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1½ pounds spinach",
+"9 fresh mushrooms",
+"½ pound crumbled bacon",
+"2 hard boiled eggs - crumbled",
+"1 (11-ounce) can mandarin oranges (optional)"
+]
+],
+[
+"Dressing",
+[
+"½ cup olive oil",
+"½ cup cider vinegar",
+"¼ cup sugar",
+"½ teaspoon salt",
+"½ teaspoon paprika",
+"¼ teaspoon dry mustard",
+"¼ teaspoon ground pepper",
+"¼ teaspoon celery salt",
+"½ medium onion finely chopped"
+]
+]
+],
+"steps": [
+"Make dressing early and let set at room temperature. It will blend better if you do this. Shake it every once in awhile."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6444"
+],
+"alt": "Spinach Salad Spinach Salad (Grandma Val)",
+"copies": [],
+"see": [],
+"th": [
+6,
+6
+]
+},
+{
+"id": "strawberry-salad-with-pretzel-base",
+"t": "Strawberry Salad with Pretzel Base",
+"c": "Salads and dressings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Base",
+[
+"2 cups coarsely crushed pretzels",
+"⅔ cup melted margarine",
+"2 tablespoons sugar"
+]
+],
+[
+"2nd layer",
+[
+"1 (8-ounce) packages cream cheese",
+"1 cup sugar",
+"1 (9-ounce) packages Cool Whip"
+]
+],
+[
+"3rd layer",
+[
+"2 (3-ounce) packages strawberry Jello",
+"2 cups boiling water",
+"2 (10-ounce) packages frozen strawberries"
+]
+]
+],
+"steps": [
+"Mix above, put in 9 x 13 baking dish. Bake 350° 8-10 minutes, brown and cool.",
+"Cream [cream cheese and sugar] well and fold in [Cool Whip].",
+"Spread over above and cool thoroughly.",
+"[Jello] dissolved in [boiling water]. Mix in frozen strawberries. Stir until thawed and starts to thicken.",
+"Add to above 2 layers and chill."
+],
+"notes": [
+"Good with topping and Dream Whip or nuts or additional base mix on top."
+],
+"check": [],
+"photos": [
+"6333",
+"6334"
+],
+"alt": "Strawberry Salad with Pretzel Base",
+"copies": [],
+"see": [],
+"th": [
+0,
+0
+]
+},
+{
+"id": "bean-sausage-casserole",
+"t": "Bean Sausage Casserole",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1½ pounds hot sausage",
+"1 cup chopped onions",
+"1 cup chopped celery",
+"1 tablespoon mustard",
+"1 cup brown sugar",
+"1 small tomatoe paste",
+"1 can tomato soup",
+"1 can green beans - drain",
+"1 can yellow beans - drain",
+"1 can hot red chili beans",
+"1 can pork and beans",
+"1 can kidney beans",
+"1 can lima beans - drain"
+]
+]
+],
+"steps": [
+"Brown sausage, onions and celery. Add 1 tablespoon mustard, brown sugar, tomatoe paste, tomato soup. Simmer 15 minutes.",
+"Pour over [the beans]. Bake 1 hour 350°."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6482"
+],
+"alt": "Bean Sausage Casserole",
+"copies": [],
+"see": [],
+"th": [
+6,
+9
+]
+},
+{
+"id": "broccoli-and-cheese-casserole",
+"t": "Broccoli and Cheese Casserole",
+"c": "Mains and sides",
+"frm": "Donna",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 (10-ounce) packages frozen brocolli or same amount fresh brocolli",
+"1 small can sliced mushrooms",
+"2 cups grated mozzerella cheese (1 cup + 1 cup)",
+"1 can cream of mushroom soup",
+"Buttered bread crumbs"
+]
+]
+],
+"steps": [
+"Cook [brocolli] till crisp tender.",
+"Layer in a buttered casserole: ½ of the broccoli; 1 small can sliced mushrooms; 1 cup grated mozzerella cheese; other ½ of the brocolli; 1 can cream of mushroom soup; 1 cup grated mozzerella cheese.",
+"Cover with buttered bread crumbs. Bake 325° 40 minutes."
+],
+"notes": [
+"Sometimes I add cooked noodles."
+],
+"check": [],
+"photos": [
+"6391"
+],
+"alt": "Broccoli & Cheese Casserole Brocolli & Cheese Casserole",
+"copies": [],
+"see": [],
+"th": [
+2,
+3
+]
+},
+{
+"id": "carrots-with-cheese-sauce",
+"t": "Carrots with Cheese Sauce",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"8 or 9 carrots",
+"1 can celery (cream of celery)",
+"Small package, 4 ounces Velvetta cheeze"
+]
+]
+],
+"steps": [
+"[Carrots:] boil them.",
+"½ hour oven."
+],
+"notes": [
+"No oven temperature on the page."
+],
+"check": [],
+"photos": [
+"6463"
+],
+"alt": "Carrots with Cheeze Sauce Carrots with Cheese Sauce",
+"copies": [],
+"see": [],
+"th": [
+0,
+8
+]
+},
+{
+"id": "chicken-cacciatore",
+"t": "Chicken Cacciatore",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2½ - 3 pounds chicken",
+"¼ cup cooking oil",
+"2 small cans stewed tomatoes",
+"2 cloves garlic",
+"1 (8-ounce) sauce",
+"¼ tablespoon pepper",
+"1 teaspoon oregno or dryed basil",
+"Celery seed",
+"Bay leaves"
+]
+]
+],
+"steps": [
+"Cover and simmer."
+],
+"notes": [
+"\"2 med.\" and \"1 16 oz. tomatoes\" are crossed out. No cooking time on the page."
+],
+"check": [],
+"photos": [
+"6475"
+],
+"alt": "Chicken Catcatori Chicken Cacciatore (\"Catcatori\")",
+"copies": [],
+"see": [],
+"th": [
+0,
+9
+]
+},
+{
+"id": "dens-white-wine-seafood-lasagna",
+"t": "Den's White Wine Seafood Lasagna",
+"c": "Mains and sides",
+"frm": "Den",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 stick butter",
+"Onion - ½",
+"Garlic - 1 tablespoon (\"spoonful\" is crossed out)",
+"White wine - bottle of white Catabaw [Catawba]",
+"Old Bay seasoning",
+"Seafood",
+"Half and half cream - quart",
+"1 tablespoon Dijon mustard",
+"Parmesan cheese - ½ cup"
+]
+]
+],
+"steps": [
+"Saute butter, onion, garlic, 1 cup wine with seafood. Remove seafood and add rest of the wine - cook down (reduce).",
+"Add half and half cream quart, 1 tablespoon Dijon mustard, parmesan cheese ½ cup.",
+"Layer - and bake 350° 45 minutes."
+],
+"notes": [
+"The card doesn't say how much or what kind of seafood, or list the noodles."
+],
+"check": [],
+"photos": [
+"6438"
+],
+"alt": "Den's White Wine Seafood Lasagna",
+"copies": [],
+"see": [],
+"th": [
+0,
+6
+]
+},
+{
+"id": "eggplant-casserole",
+"t": "Eggplant Casserole",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 egg plant cut about ¼ inch",
+"8 ounces fat free small curd cottage cheese",
+"8 ounces fat free ricotta cheese",
+"½ cup parmesean cheese",
+"1 jar sauce",
+"1 can fire roasted tomatoes",
+"Olive oil, salt and pepper",
+"Mozzarella"
+]
+]
+],
+"steps": [
+"[Cottage cheese, ricotta:] mix. [Sauce, tomatoes:] mix.",
+"Toss eggplant with some olive oil, salt and pepper. Put on grill till it gets marks on both sides.",
+"Sauce on bottom - eggplant - mozzarella - ricotta mixture layer with Parmesan on top.",
+"350° 1 hour 8 inch square pan."
+],
+"notes": [
+"The notepaper is printed \"A Family Favorite\"."
+],
+"check": [],
+"photos": [
+"6439"
+],
+"alt": "Eggplant Casserole Egg Plant Casserole",
+"copies": [],
+"see": [],
+"th": [
+1,
+6
+]
+},
+{
+"id": "fried-green-tomatoes",
+"t": "Fried Green Tomatoes",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"Tomatoes",
+"Salt and pepper"
+]
+],
+[
+"1st plate",
+[
+"1 cup flour",
+"1 tablespoon garlic powder"
+]
+],
+[
+"2nd plate",
+[
+"3 eggs",
+"2 tablespoons buttermilk"
+]
+],
+[
+"3rd plate",
+[
+"1½ cups panko bread crumbs",
+"Pinch cayenne",
+"Pinch paprika"
+]
+]
+],
+"steps": [
+"Cut tomatoes in ½ inch slice. Salt and pepper both sides.",
+"1. Coat with flour. 2. Then buttermilk and eggs. 3. Panko.",
+"I fried mine in coconut oil cuz won't burn."
+],
+"notes": [
+"The page has no title, and its top edge is torn. Mike confirmed the name."
+],
+"check": [],
+"photos": [
+"6465"
+],
+"alt": "Fried Tomatoes, breaded",
+"copies": [],
+"see": [
+"dipping-sauce"
+],
+"th": [
+2,
+8
+]
+},
+{
+"id": "homemade-noodles",
+"t": "Homemade Noodles",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 beaten egg (or 2 yokes)",
+"2 tablespoons milk",
+"½ teaspoon salt",
+"Approximately 1 cup flour"
+]
+]
+],
+"steps": [
+"[Egg, milk, salt:] combine with wooden spoon in bowl.",
+"Approximately 1 cup flour - add gradually to make stiff dough. Roll out very thin. Let stand till dry 20 minutes. Flour board. Roll up or layer. Slice thin - dry and store."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6352"
+],
+"alt": "Home Made Noodles Homemade Noodles",
+"copies": [],
+"see": [],
+"th": [
+1,
+1
+]
+},
+{
+"id": "peggys-string-beans",
+"t": "Peggy's String Beans",
+"c": "Mains and sides",
+"frm": "Peggy",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 pints string beans - drained",
+"1 can mushrooms",
+"⅗ or ⅔ can chopped pimentos",
+"1 clove garlic (chopped fine)",
+"Olive oil, enough to coat beans",
+"Little onion salt and garlic salt"
+]
+]
+],
+"steps": [
+"Sautee 1 clove garlic (chopped fine) in enough olive oil to coat beans. Little onion salt and garlic salt.",
+"Mix both mixtures and marinate overnight or equivelant.",
+"Bake in microwave 6 to 10 minutes stirring few times."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6407"
+],
+"alt": "Peggy's String Beans",
+"copies": [],
+"see": [],
+"th": [
+2,
+4
+]
+},
+{
+"id": "pizza-alfredo-sauce",
+"t": "Pizza Alfredo Sauce",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 cup heavy cream",
+"4 tablespoons butter",
+"Pinch salt and pepper",
+"¾ cup Parmesean cheese",
+"1 teaspoon sherry (\"I use 1 teaspoon sherry but you don't have to.\")",
+"1-2 teaspoons cornstarch, to thicken",
+"1-2 teaspoons garlic powder",
+"Onion powder"
+]
+]
+],
+"steps": [
+"[Cream, butter:] melt slowly. [Add the rest.]",
+"To thicken add 1-2 teaspoons cornstarch.",
+"[Garlic powder, onion powder:] use according to your taste."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6453"
+],
+"alt": "Pizza Alfredo Sauce",
+"copies": [],
+"see": [],
+"th": [
+3,
+7
+]
+},
+{
+"id": "posh-squash",
+"t": "Posh Squash",
+"c": "Mains and sides",
+"frm": "",
+"makes": "6-8 serves",
+"ing": [
+[
+"",
+[
+"5 medium / 2 pounds yellow squash, sliced",
+"2 eggs",
+"1 cup mayonnaise",
+"1 small onion, chopped",
+"¼ cup chopped green pepper",
+"1 cup grated parmesan cheese",
+"Salt and pepper",
+"Buttered bread crumbs"
+]
+]
+],
+"steps": [
+"Cook squash 'til just tender. Drain.",
+"Beat eggs. Add all ingredients to eggs. Pour into buttered bread crumbs.",
+"Bake at 30 minutes or until knife is clean. 350°"
+],
+"notes": [],
+"check": [],
+"photos": [
+"6357"
+],
+"alt": "Posh Squash",
+"copies": [],
+"see": [],
+"th": [
+5,
+1
+]
+},
+{
+"id": "sausage-and-rice-casserole",
+"t": "Sausage and Rice Casserole",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 pound medium hot sausage (fry and save 2 tablespoons drippings)",
+"½ stick margarine, melted",
+"1 cup chopped pepper",
+"1 cup chopped onions",
+"1 cup chopped celery",
+"1 large can of mushrooms or 2 cups of fresh mushrooms",
+"4 cups water",
+"2 envelopes Lipton Chicken Noodle Soup",
+"1 cup raw rice"
+]
+]
+],
+"steps": [
+"[Drippings, margarine, pepper, onions, celery:] sauté until soft.",
+"[Water, soup, rice:] bring to boil and cook till rice is done (20 to 25 minutes or more).",
+"When cooked, mix all together including the mushrooms which can be cooked, sautéd, or just mixed in at last if using the canned mushrooms.",
+"You can add a little chicken broth if it seems dry. Serve immediately or heat up in microwave."
+],
+"notes": [
+"NOTE: Makes a big casserole."
+],
+"check": [],
+"photos": [
+"6350",
+"6351"
+],
+"alt": "Sausage & Rice Casserole",
+"copies": [],
+"see": [],
+"th": [
+0,
+1
+]
+},
+{
+"id": "spaghetti-sauce-1",
+"t": "Spaghetti Sauce #1",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"Tomatoes, full big pan - or ¾ of a slow cooker",
+"Black pepper",
+"Red pepper flakes",
+"Salt",
+"Garlic (squeese) (2)",
+"Pinch of oragano",
+"Pinch of sugar (literally)",
+"Sprinkle galic powder",
+"Tomatoe paste, 1 large can 1 small",
+"\"Hungarian hot ?\" and \"Jalapeno ?\" [peppers; both have question marks on the page]"
+]
+]
+],
+"steps": [
+"Make just like soup. Add [the seasonings]. Put through strainer.",
+"Add tomatoe paste."
+],
+"notes": [
+"The words after \"or\" run off the edge of the paper. Mike filled in the slow cooker."
+],
+"check": [],
+"photos": [
+"6485"
+],
+"alt": "#1 Spaghetti Sauce Spaghetti Sauce #1",
+"copies": [],
+"see": [
+"dens-tomato-basil-soup"
+],
+"th": [
+8,
+9
+]
+},
+{
+"id": "tempura",
+"t": "Tempura",
+"c": "Mains and sides",
+"frm": "Nana Chan",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 cup flour",
+"1 cup water",
+"1 tablespoon sugar",
+"1 tablespoon baking powder",
+"1 egg"
+]
+]
+],
+"steps": [
+"Mix all."
+],
+"notes": [
+"A heart is drawn on the page, and a Japanese note reads roughly: \"Steve-chan, Denise-chan, I love you, give me a kiss\" [rough translation]. Its last line is partly covered, so that part is a best guess."
+],
+"check": [],
+"photos": [
+"6450"
+],
+"alt": "Tempura",
+"copies": [],
+"see": [],
+"th": [
+0,
+7
+]
+},
+{
+"id": "tuna-fish-and-noodles",
+"t": "Tuna Fish and Noodles",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"⅓ pound noodles to 1 quart water",
+"A little oil",
+"1 can tuna",
+"1 can mushroom soup",
+"1 can milk",
+"Salt, pepper and butter"
+]
+]
+],
+"steps": [
+"Cook or boil noodles in salted water, add a little oil. ⅓ pound noodles to 1 quart water. Cook over low heat and watch water doesn't boil away. Add more.",
+"When tender add 1 can tuna, 1 can mushroom soup, 1 [can] milk, salt, pepper and butter.",
+"Bake 350° 1 hour."
+],
+"notes": [
+"The card leaves out the tuna. Mike filled in the amount and when to add it."
+],
+"check": [],
+"photos": [
+"6356"
+],
+"alt": "Tuna Fish & Noodles",
+"copies": [],
+"see": [],
+"th": [
+4,
+1
+]
+},
+{
+"id": "tuna-melts",
+"t": "Tuna Melts",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"¼ cup cubed American cheese, white",
+"1 (6-ounce) tuna, flaked",
+"5-6 hord boild [hard boiled] eggs, chopped",
+"2 tablespoons chopped onion",
+"2 tablespoons sweet pickles",
+"2 tablespoons green olives",
+"2 tablespoons green peppers",
+"½ cup mayonnaise"
+]
+]
+],
+"steps": [
+"Put on bun. Wrap in foil. Bake 250° - 30-45 minutes."
+],
+"notes": [
+"The page has no title. Mike says the family called these Tuna Melts."
+],
+"check": [],
+"photos": [
+"6484"
+],
+"alt": "Hot Tuna Buns, tuna and egg buns",
+"copies": [],
+"see": [],
+"th": [
+7,
+9
+]
+},
+{
+"id": "turkey-lasagna",
+"t": "Turkey Lasagna",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"16 ounces American cheese",
+"16 ounces lasanga noodles, cooked",
+"1 can cream of chicken soup",
+"2 can cream of mushroom",
+"1 cup grated parmesaun cheese",
+"1 cup sour cream",
+"½ cup grated onion",
+"1 cup sliced black olives",
+"¼ cup pimentoes",
+"½ teaspoon garlic salt",
+"2 or 3 cup turkey or chicken, chopped"
+]
+]
+],
+"steps": [
+"[Soups, parmesan, sour cream, onion, olives, pimentoes, garlic salt:] blend and stir in meat.",
+"Put ¼ meat on bottom 12 x 18 pan and layer with noodles, sauce and cheese, ending with cheese. 350° 40-45 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6373",
+"6374"
+],
+"alt": "Turkey Lasagna",
+"copies": [],
+"see": [],
+"th": [
+3,
+2
+]
+},
+{
+"id": "zucchini-boats",
+"t": "Zucchini \"Boats\"",
+"c": "Mains and sides",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 medium zucchini - chopped",
+"½ tablespoon olive oil",
+"8 ounces Italian sausage",
+"Pinch of garlic powder",
+"4 slices of onion - chopped",
+"1 medium tomato diced",
+"Pepper (\"salt\" is crossed out)"
+]
+],
+[
+"Topping",
+[
+"½ cup shredded mozzarella chees",
+"¼ cup Parmesan cheese",
+"¼ cup bread crumbs"
+]
+]
+],
+"steps": [
+"[Oil, sausage:] brown (about 4 minutes), add chopped zucchini, onion, tomato and salt and pepper and garlic. Cover and cook until soft (about 4 minutes).",
+"Put in 8 x 8 baking dish, top with cheeses. Bake 400° - 20 minutes."
+],
+"notes": [
+"Dated (2016)."
+],
+"check": [],
+"photos": [
+"6441"
+],
+"alt": "Zucchini \"Boats\"",
+"copies": [],
+"see": [],
+"th": [
+3,
+6
+]
+},
+{
+"id": "3-loaves-bread",
+"t": "3 Loaves Bread",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "3 loaves",
+"ing": [
+[
+"",
+[
+"2 tablespoons Crisco, melted and cooled",
+"½ cake yeast covered with warm water",
+"¼ cup sugar",
+"1 tablespoon salt",
+"3 cups warm water",
+"8½ cups flour"
+]
+]
+],
+"steps": [
+"Mix sugar, salt and warm water. Add Crisco and yeast. [Add] flour.",
+"Turn out on floured surface for 10 minutes.",
+"Knead and raise to double in covered pan. Knead and let double again (twice).",
+"Shape - raise to double in pans. Bake 350° 45-50 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6449"
+],
+"alt": "3 Loaves Bread",
+"copies": [],
+"see": [],
+"th": [
+11,
+6
+]
+},
+{
+"id": "apple-fritters",
+"t": "Apple Fritters",
+"c": "Breads and doughs",
+"frm": "Phyllis Pettitt",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1½ cups flour",
+"¼ cup sugar",
+"2 teaspoons baking powder",
+"½ cup milk",
+"2 eggs",
+"2 cups apples (chopped)",
+"1 teaspoon cinnamon"
+]
+]
+],
+"steps": [
+"[Everything:] blend.",
+"Drop by spoonful in hot oil in electric skillet - (350°). Cook until golden brown."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6442"
+],
+"alt": "Apple Fritters",
+"copies": [],
+"see": [],
+"th": [
+4,
+6
+]
+},
+{
+"id": "corn-tortillas",
+"t": "Corn Tortillas",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 cup masa harina brand dehydrated masa flour",
+"1 teaspoon salt",
+"1¼ cup cold water"
+]
+]
+],
+"steps": [
+"Combine flour, salt, and water; knead to blend well; set aside for 15 minutes - do not refrigerate.",
+"Shape dough into walnut-sized pieces. Roll very thin or press each ball between 2 sheets of wax paper to form a 6 inch circle.",
+"Bake on hot, ungreased griddle. In a few seconds the edges will begin to dry out, at this point turn tortilla and let cook for slightly longer period until second side is slightly browned. Then flip back onto the first side and let it finish cooking; whole process should take about 2 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6346",
+"6347"
+],
+"alt": "Corn Tortillas",
+"copies": [],
+"see": [],
+"th": [
+10,
+0
+]
+},
+{
+"id": "flour-tortillas",
+"t": "Flour Tortillas",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"4 cup flour",
+"1½ teaspoons salt",
+"½ cup lard or shortening",
+"1 cup warm water"
+]
+]
+],
+"steps": [
+"Cut in lard or shortening with pastry blender or with fingers until course. Dissolve salt in water and gradually add to flour mix.",
+"Knead dough well, cover, and set aside for 2 hours or 3.",
+"Knead dough again and divide into 10 balls. Roll each ball out on floured board to ⅛ inch thickness.",
+"Place tortilla on moderately hot griddle for about 20 seconds. Flip over and cook for a few seconds on other side."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6418",
+"6419"
+],
+"alt": "Flour Tortillas",
+"copies": [],
+"see": [],
+"th": [
+9,
+4
+]
+},
+{
+"id": "monkey-bread",
+"t": "Monkey Bread",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"4 can bisquits [biscuits]",
+"1 cup sugar",
+"2½ teaspoons cinnamon",
+"1 stick margarine"
+]
+]
+],
+"steps": [
+"Cut [biscuits] in quarter. Roll in cinnamon and sugar. Grease bunt pan.",
+"Melt 1 stick margarine. Combine rest of sugar mixture and dump on top.",
+"Bake 350° - 30-45 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6445"
+],
+"alt": "Monkey Bread",
+"copies": [],
+"see": [],
+"th": [
+7,
+6
+]
+},
+{
+"id": "nut-roll-makes-4",
+"t": "Nut Roll (makes 4)",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "Makes 4",
+"ing": [
+[
+"",
+[
+"½ cup milk",
+"1 tablespoon sugar",
+"1 large packet of dry yeast (or 2½ small packets)",
+"5 cups flour",
+"½ cup sugar",
+"½ pound margarine - \"2 sticks\"",
+"1 cup sour cream (¾ is scribbled out)",
+"3 egg yolks"
+]
+],
+[
+"Nut Mixture",
+[
+"2 pounds ground nuts",
+"About 1 cup of sugar, more to taste. \"Not too sweet!!\"",
+"Milk (\"Moisten with egg whites and milk\"; the words \"Moisten with egg whites\" are crossed out in green)"
+]
+]
+],
+"steps": [
+"Heat ½ cup milk - mix in 1 tablespoon sugar and 1 large packet of dry yeast (or 2½ small packets).",
+"Mix flour, sugar and margarine - like a pie dough. Then add sour cream, egg yolks and yeast mixture.",
+"Then mix good - roll out.",
+"Bake at 350° until golden brown."
+],
+"notes": [
+"The card gives no baking time. Mike added \"until golden brown\".",
+"The card is torn beside the yeast. Mike filled in the packet sizes."
+],
+"check": [],
+"photos": [
+"6378",
+"6379"
+],
+"alt": "Nut Roll (makes 4)",
+"copies": [],
+"see": [
+"nut-roll-moms-sweeter"
+],
+"th": [
+6,
+2
+]
+},
+{
+"id": "nut-roll-moms-sweeter",
+"t": "Nut Roll (Mom's sweeter)",
+"c": "Breads and doughs",
+"frm": "Mom (starred “Mom's sweeter”)",
+"makes": "Makes 8",
+"ing": [
+[
+"",
+[
+"1 pint sour cream (2 cups)",
+"1 stick butter",
+"1 tablespoon vanilla",
+"2 packages dry yeast",
+"⅓ cup warm water",
+"6 cups flour",
+"½ cup sugar",
+"1 teaspoon salt",
+"½ teaspoon baking soda",
+"5 beaten eggs"
+]
+],
+[
+"Nut Filling",
+[
+"Nuts, ground",
+"Sugar - about 1 cup to 2 pounds of nuts",
+"1 can milk",
+"1 stick margarine",
+"1 teaspoon vanilla"
+]
+]
+],
+"steps": [
+"[Sour cream, butter, vanilla:] heat until butter is melted.",
+"Dissolve 2 packages dry yeast in a ⅓ cup warm water.",
+"[Everything:] add to gether - and knead. Cut into 8 balls - and let raise about 1 hour - Roll and fill - Raise again 1 hour. Brush with beaten egg before baking.",
+"350° 30 minutes.",
+"Heat 1 can milk - 1 stick margarine and 1 teaspoon vanilla. You made need more than 1 can.",
+"Add milk mixture to nuts slowly until right consistency."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6380",
+"6381"
+],
+"alt": "Nut Roll (\"Mom's sweeter\") Nut Roll - \"Mom's Sweeter\" (makes 8)",
+"copies": [],
+"see": [
+"nut-roll-makes-4"
+],
+"th": [
+7,
+2
+]
+},
+{
+"id": "pizza-dough",
+"t": "Pizza Dough",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3 cups luke warm water",
+"½ cup sugar",
+"½ cup oil",
+"3 packages dry yeast",
+"8 cups flour",
+"1 tablespoon salt"
+]
+]
+],
+"steps": [
+"[Water, sugar, oil, yeast:] let stand 15 minutes.",
+"[Add flour and salt.] Mix well and knead 10 minutes - oil bowl and cover.",
+"Raise 1 hour or until double. Spread in pan and oil top.",
+"400°. Bake with toppings 10 minutes. Top with cheese, bake 10 or 15 minutes or until bottom is brown."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6467"
+],
+"alt": "Pizza Dough",
+"copies": [],
+"see": [
+"pizza-hut-dough"
+],
+"th": [
+4,
+8
+]
+},
+{
+"id": "pizza-hut-dough",
+"t": "Pizza Hut Dough",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2½ cups flour",
+"1 teaspoon salt",
+"1 teaspoon sugar",
+"1 tablespoon yeast",
+"1⅓ cups warm water (or 1⅓ water + ¼ cup dry milk, or 1⅓ cups warm milk)",
+"2 tablespoons olive oil"
+]
+],
+[
+"Triple Recipe",
+[
+"4 cups water",
+"7½ cups flour",
+"1 tablespoon salt",
+"1 tablespoon sugar",
+"3 tablespoons yeast",
+"6 tablespoons olive oil"
+]
+]
+],
+"steps": [
+"Combine dry ingredients: In large bowl mix flour, salt, sugar.",
+"In small bowl dissolve 1 tablespoon yeast in 1⅓ cups warm water - let sit 5 minutes.",
+"Add flour mixture with yeast mixture plus 2 tablespoons olive oil. Mix until dough forms. Knead on floured board 10 minutes.",
+"1st rise: Place dough in lightly oiled bowl - cover with damp cloth and let rise about 1 hour or doubled in size.",
+"Punch down dough to release air. Divide into equal parts and roll out.",
+"Let rise again 15-20 minutes before adding toppings.",
+"Bake 475° 12-15 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6436",
+"6437"
+],
+"alt": "Pizza Hut Dough",
+"copies": [],
+"see": [
+"pizza-dough"
+],
+"th": [
+11,
+5
+]
+},
+{
+"id": "rhubarb-bread-can-freeze-raw",
+"t": "Rhubarb Bread (can freeze raw)",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1½ cup brown sugar",
+"⅔ cup margarine",
+"1 egg",
+"1 cup buttermilk (I use powered [powdered]) or 1 cup sour milk",
+"1 teaspoon soda",
+"2½ cup flour",
+"1 teaspoon vanilla",
+"½ cup nuts",
+"1½ cup diced rhubarb"
+]
+],
+[
+"Topping",
+[
+"½ cup granulated sugar",
+"½ teaspoon cinnamon",
+"1 tablespoon melted margarine"
+]
+]
+],
+"steps": [
+"Beat as for cake - fold in nuts and rhubarb.",
+"Pour mixture into 2 greased and floured bread pans or empty fruit or vegetable cans.",
+"Sprinkle topping on top. 325° 40 minutes - let stand 5 minutes."
+],
+"notes": [
+"\"Can freeze raw\" is written at the top."
+],
+"check": [],
+"photos": [
+"6480"
+],
+"alt": "Rhubarb Bread (fourth copy) Rhubarb Bread (IMG_6480 card)",
+"copies": [
+"rhubarb-bread-cursive-card",
+"rhubarb-bread-sour-milk-card",
+"rhubarb-bread-stained-card"
+],
+"see": [],
+"th": [
+5,
+9
+]
+},
+{
+"id": "rhubarb-bread-cursive-card",
+"t": "Rhubarb Bread (cursive card)",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1½ cups brown sugar, firmly packed",
+"⅔ cup margarine",
+"1 egg",
+"1 cup sour or buttermilk",
+"1 teaspoon baking soda",
+"2½ cups flour",
+"1½ cups diced rhubarb",
+"½ cup chopped nuts",
+"½ cup sugar",
+"½ teaspoon cinnamon",
+"1 tablespoon melted margarine",
+"1 teaspoon vanilla"
+]
+]
+],
+"steps": [
+"Mix melted margarine, white sugar and cinnamon together and set aside until bread dough mixed.",
+"Combine brown sugar and margarine. Stir in egg and milk, mix well. Add vanilla.",
+"Sift baking soda with flour. Stir in brown sugar-margarine mixture. Mix in rhubarb and nuts.",
+"Pour mixture into two well greased and floured bread pans. Sprinkle the melted margarine mixture on top.",
+"Bake in 325° oven 40 minutes or until done. Let stand 5 minutes then remove from pans to cool."
+],
+"notes": [
+"The card gives no vanilla amount. Mike confirmed 1 teaspoon."
+],
+"check": [],
+"photos": [
+"6370",
+"6371"
+],
+"alt": "Rhubarb Bread (second copy) Rhubarb Bread (cursive card)",
+"copies": [
+"rhubarb-bread-sour-milk-card",
+"rhubarb-bread-stained-card",
+"rhubarb-bread-can-freeze-raw"
+],
+"see": [],
+"th": [
+1,
+2
+]
+},
+{
+"id": "rhubarb-bread-sour-milk-card",
+"t": "Rhubarb Bread (sour milk card)",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1½ cups packed brown sugar",
+"⅔ cup margarine",
+"1 egg",
+"1 cup sour milk or buttermilk or sour cream",
+"1 teaspoon soda",
+"2½ cups flour",
+"1 teaspoon vanilla",
+"1½ cups diced rhubarb",
+"½ cup nuts (walnuts)"
+]
+],
+[
+"Topping",
+[
+"½ cup sugar",
+"½ teaspoon cinnamon",
+"1 tablespoon melted margarine"
+]
+]
+],
+"steps": [
+"325° 40 minutes. Grease and flour 2 loaf pans.",
+"Mix like a cake and put into 2 loaf pans.",
+"Mix and sprinkle on top of batter.",
+"Bake 40 minutes and let set 5-10 minutes. Remove from pans."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6348",
+"6349"
+],
+"alt": "Rhubarb Bread (first copy) Rhubarb Bread (sour milk version)",
+"copies": [
+"rhubarb-bread-cursive-card",
+"rhubarb-bread-stained-card",
+"rhubarb-bread-can-freeze-raw"
+],
+"see": [],
+"th": [
+11,
+0
+]
+},
+{
+"id": "rhubarb-bread-stained-card",
+"t": "Rhubarb Bread (stained card)",
+"c": "Breads and doughs",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1½ cup brown sugar (packed)",
+"⅔ cup margarine",
+"1 egg",
+"1 cup sour milk or buttermilk",
+"1 teaspoon baking soda",
+"2½ cup flour",
+"½ cup chopped nuts",
+"½ cup sugar (white)",
+"½ teaspoon cinnamon",
+"1 tablespoon melted margarine",
+"1½ cup diced rhubarb",
+"1 teaspoon vanilla (added in faded ink)"
+]
+]
+],
+"steps": [
+"Mix melted margarine, white sugar and cinnamon together and set aside.",
+"Combine brown sugar and margarine. Stir in egg and milk and mix well - add vanilla.",
+"Sift (I don't) soda with flour. Stir in to 2nd mixture. Add rhubarb and nuts.",
+"Pour mixture into two greased and floured pans. Sprinkle the 1st mixture on top.",
+"325° 40 minutes or until a toothpick comes out clean. Let stand 5 minutes and remove and cool."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6384",
+"6385"
+],
+"alt": "Rhubarb Bread (stained card, with \"I don't\" note) Rhubarb Bread (third copy)",
+"copies": [
+"rhubarb-bread-cursive-card",
+"rhubarb-bread-sour-milk-card",
+"rhubarb-bread-can-freeze-raw"
+],
+"see": [],
+"th": [
+10,
+2
+]
+},
+{
+"id": "rolls",
+"t": "Rolls",
+"c": "Breads and doughs",
+"frm": "Jane",
+"makes": "3 dozen",
+"ing": [
+[
+"",
+[
+"¼ cup warm water",
+"1 tablespoon sugar",
+"1 package dry yeast",
+"¾ cup sugar",
+"½ cup oil",
+"2 cup warm water",
+"1½ teaspoons salt",
+"7 cup flour"
+]
+]
+],
+"steps": [
+"[First 3:] let stand 10 minutes.",
+"Mix and put in covered pan. After 3 hours, knead. Let rise 1½ hour. Shape and let rise 8 hours. 325°"
+],
+"notes": [
+"No baking time is given."
+],
+"check": [],
+"photos": [
+"6422"
+],
+"alt": "Rolls",
+"copies": [],
+"see": [],
+"th": [
+0,
+5
+]
+},
+{
+"id": "apple-sheet-pie-moms",
+"t": "Apple Sheet Pie (Mom's)",
+"c": "Pies",
+"frm": "Mom",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3 cups flour",
+"1½ teaspoons salt",
+"1¼ cups Crisco",
+"1 egg yolk",
+"Milk",
+"3 cups Rice Krispie",
+"Sliced apples, sugar and cinnamon",
+"1 egg white",
+"Sugar, to sprinkle"
+]
+]
+],
+"steps": [
+"[Flour, salt, Crisco:] mix like pie dough.",
+"1 egg yolk put into measuring [cup], fill with milk to measure ⅔ cup, plus add 2 more tablespoon.",
+"Mix and divide into 2 balls - roll out.",
+"3 cups Rice Krispie, place in bottom of dough. Add sliced apples, sugar and cinnamon.",
+"Cover with dough and seal. Beat egg white till frothy and spread on top. Sprinkle with sugar.",
+"Bake 350° 45 minutes."
+],
+"notes": [
+"No amounts for the apples, sugar and cinnamon."
+],
+"check": [],
+"photos": [
+"6471"
+],
+"alt": "Apple Sheet Pie Apple Sheet Pie (Mom's)",
+"copies": [
+"apple-squares"
+],
+"see": [],
+"th": [
+8,
+8
+]
+},
+{
+"id": "grasshopper-pie",
+"t": "Grasshopper Pie",
+"c": "Pies",
+"frm": "Brenda Atkins",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 cups sugar",
+"1 stick margarine (melted)",
+"6 eggs",
+"Pinch salt",
+"1 teaspoon vanilla",
+"1 tablespoon vinegar",
+"1 cup coconut",
+"1 cup chopped pecans"
+]
+]
+],
+"steps": [
+"Mix and pour into unbaked pie shell. Bake 350° 40 to 45 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6390"
+],
+"alt": "Grasshopper Pie",
+"copies": [],
+"see": [],
+"th": [
+1,
+3
+]
+},
+{
+"id": "impossible-pie-coconut",
+"t": "Impossible Pie (coconut)",
+"c": "Pies",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 cup sugar",
+"½ stick margarine",
+"4 eggs",
+"½ cup Bisquick",
+"2 cups of milk",
+"1 teaspoon of vanilla",
+"½ cup of coconut"
+]
+]
+],
+"steps": [
+"[Sugar, margarine:] cream. Add 4 eggs, ½ cup Bisquick, 2 cups of milk. Beat 5 minutes.",
+"1 teaspoon of vanilla, ½ cup of coconut. Pour into buttered 9 inch pan.",
+"Bake 350° 45 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6404"
+],
+"alt": "Impossible Pie Impossible Pie (coconut)",
+"copies": [],
+"see": [],
+"th": [
+11,
+3
+]
+},
+{
+"id": "lemon-meringue-pie",
+"t": "Lemon Meringue Pie",
+"c": "Pies",
+"frm": "",
+"makes": "9 inch pie",
+"ing": [
+[
+"",
+[
+"1½ cup sugar",
+"⅓ cup plus 1 tablespoon cornstarch",
+"1½ cup water",
+"3 egg yolks, slightly beaten",
+"3 tablespoon margarine or butter",
+"2 teaspoons grated lemon rind or peel",
+"½ cup lemon juice",
+"2 drops yellow food color if desired"
+]
+]
+],
+"steps": [
+"Mix sugar and cornstarch in 2-quart sauce pan. Add water gradually. Cook over medium heat, stirring constantly, until mixture thickens and boils. Boil 1 minute.",
+"Gradually stir at least half of the hot mixture into egg yolks. Stir into hot mixture in sauce pan. Boil and stir 1 minute.",
+"Remove from heat. Stir in margarine, lemon peel, lemon juice and food coloring. Pour into pie shell."
+],
+"notes": [
+"The card does not include the meringue."
+],
+"check": [],
+"photos": [
+"6358",
+"6359"
+],
+"alt": "Lemon Meringue Pie",
+"copies": [],
+"see": [
+"meringue"
+],
+"th": [
+6,
+1
+]
+},
+{
+"id": "meringue",
+"t": "Meringue",
+"c": "Pies",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3 egg whites",
+"¼ teaspoon cream of tarter",
+"6 tablespoons granulated or packed brown sugar",
+"½ teaspoon vanilla"
+]
+]
+],
+"steps": [
+"Beat egg whites and cream tartar in medium bowl until foamy. Beat in sugar one tablespoon at a time. Continue beating until stiff and glossy. Do not underbeat. Beat in vanilla.",
+"Spoon on hot pie filling, carefully sealing merengue to edge of crust to prevent shrinking or weeping.",
+"Bake in 350° oven 8 to 10 minute until merengue is delicate brown. Cool away from draft."
+],
+"notes": [
+"Goes with the Lemon Meringue Pie (photo 6358), which is in the same style and uses 3 egg yolks."
+],
+"check": [],
+"photos": [
+"6401",
+"6402"
+],
+"alt": "Meringue",
+"copies": [],
+"see": [
+"lemon-meringue-pie"
+],
+"th": [
+9,
+3
+]
+},
+{
+"id": "pie-pastry",
+"t": "Pie Pastry",
+"c": "Pies",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 cups flour",
+"½ teaspoon salt",
+"½ teaspoon baking powder",
+"⅔ cup Crisco",
+"4 tablespoons cold water"
+]
+]
+],
+"steps": [
+"Sift flour, salt and baking powder. Rub or cut in shortening untill mixture is like coarse meal, then lightly stir in water.",
+"Place on board and roll! or divide dough in half and roll between wax paper."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6405"
+],
+"alt": "Pie Pastry",
+"copies": [],
+"see": [],
+"th": [
+0,
+4
+]
+},
+{
+"id": "rhubarb-custard-pie",
+"t": "Rhubarb Custard Pie",
+"c": "Pies",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3 to 3½ cups diced rhubarb"
+]
+],
+[
+"If using canned milk",
+[
+"2 tablespoons flour",
+"1 cup sugar",
+"2 beaten eggs",
+"1 tablespoon butter",
+"¼ teaspoon nutmeg",
+"1 cup canned milk"
+]
+],
+[
+"If using regular milk",
+[
+"⅓ cup flour",
+"1¼ cup sugar",
+"2 beaten eggs",
+"1 tablespoon butter",
+"¼ teaspoon nutmeg",
+"1 cup regular milk"
+]
+]
+],
+"steps": [
+"Can use regular milk or canned milk. Bake 400° 50-60 minutes."
+],
+"notes": [
+"Starts at the bottom of the Rhubarb Bread card and continues on the back. No crust or mixing steps are given."
+],
+"check": [],
+"photos": [
+"6480",
+"6481"
+],
+"alt": "Rhubarb Custard Pie",
+"copies": [],
+"see": [
+"rhubarb-bread-cursive-card"
+],
+"th": [
+5,
+9
+]
+},
+{
+"id": "strawberry-pie",
+"t": "Strawberry Pie",
+"c": "Pies",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 package strawberry jello (small)",
+"1 cup sugar",
+"3½ tablespoons cornstarch",
+"2 cups boiling water",
+"¾ quart strawberries",
+"Baked pie shell"
+]
+]
+],
+"steps": [
+"Mix jello, sugar and cornstarch together. Add boiling water. Cook until it becomes clear. (Boil about 1 minute.)",
+"Let cool. Add ¾ quart strawberries. Pour into baked pie shell."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6342"
+],
+"alt": "Strawberry Pie",
+"copies": [],
+"see": [],
+"th": [
+7,
+0
+]
+},
+{
+"id": "swedish-apple-pie-notebook-page",
+"t": "Swedish Apple Pie (notebook page)",
+"c": "Pies",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"4-5 apples peeled, cored and sliced",
+"1 cup plus 1 tablespoon sugar divided",
+"1 teaspoon ground cinnamon",
+"½ cup butter or margarine soften",
+"Pinch of salt",
+"1 egg",
+"1 cup flour"
+]
+]
+],
+"steps": [
+"Place apples in a buttered 9 inch or 10 inch pie pan. Mix 1 tablespoon sugar with 1 teaspoon cinnamon. Sprinkled over apples.",
+"Cream butter, 1 cup sugar, salt and egg together until smooth. Add flour and mix well. Spoon batter over apples.",
+"Bake 350° for 40-45 minutes."
+],
+"notes": [
+"Same recipe as the Swedish Apple Pie card (photo 6360), without the nuts."
+],
+"check": [],
+"photos": [
+"6448"
+],
+"alt": "Swedish Apple Pie (second copy) Swedish Apple Pie (notebook page)",
+"copies": [
+"swedish-apple-pie-with-nuts"
+],
+"see": [],
+"th": [
+10,
+6
+]
+},
+{
+"id": "swedish-apple-pie-with-nuts",
+"t": "Swedish Apple Pie (with nuts)",
+"c": "Pies",
+"frm": "",
+"makes": "6-8 servings",
+"ing": [
+[
+"",
+[
+"4 or 5 apples, peeled and sliced",
+"1 cup + 1 tablespoon sugar, devided",
+"1 teaspoon cinnamon",
+"½ cup butter or margarine, softened",
+"Pinch of salt",
+"1 egg",
+"1 cup all-purpose flour",
+"Chopped nuts"
+]
+]
+],
+"steps": [
+"Place apples in buttered 9 or 10 inch pie plate. Mix 1 tablespoon sugar and cinnamon. Sprinkle over apples.",
+"Cream butter, 1 cup sugar, salt and egg together till smooth. Add flour and mix well.",
+"Spoon batter over apples. Sprinkle with nuts. Bake 350° 40 to 45 minutes. Serve with ice cream."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6360",
+"6361"
+],
+"alt": "Swedish Apple Pie (first copy) Swedish Apple Pie",
+"copies": [
+"swedish-apple-pie-notebook-page"
+],
+"see": [],
+"th": [
+7,
+1
+]
+},
+{
+"id": "apple-cake",
+"t": "Apple Cake",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 cups sugar",
+"½ cup shortening",
+"2 eggs",
+"4 cup peeled and diced apples",
+"2 cups flour",
+"1½ teaspoons soda",
+"1½ teaspoons cinnamin"
+]
+]
+],
+"steps": [
+"Grease and flour pan. Mix sugar, flour, soda, cinnamon together. Add shortening and mix. Add apples. Dump into pan and bake!",
+"350° 45 minutes to 1 hour."
+],
+"notes": [
+"The steps don't say when to add the eggs."
+],
+"check": [],
+"photos": [
+"6363"
+],
+"alt": "Apple Cake",
+"copies": [],
+"see": [],
+"th": [
+9,
+1
+]
+},
+{
+"id": "apple-crisp-cinnamon-candy-topping",
+"t": "Apple Crisp (cinnamon candy topping)",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"¼ cup water",
+"8 apples, peeled and sliced",
+"6 tablespoons butter",
+"½ teaspoon cinnamon",
+"½ cup flour",
+"¾ cup sugar",
+"A few cinnamon candy's"
+]
+]
+],
+"steps": [
+"Water sprinkled over apples.",
+"[Butter, cinnamon, flour, sugar:] mix together and put on apples. Sprinkle a few cinnamon candy's on top.",
+"Bake 350° till done - 45 minutes - 1 hour."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6461"
+],
+"alt": "Apple Crisp (with cinnamon candies) Apple Crisp (cinnamon candy topping)",
+"copies": [],
+"see": [
+"apple-crisp-oatmeal-topping"
+],
+"th": [
+10,
+7
+]
+},
+{
+"id": "apple-crisp-oatmeal-topping",
+"t": "Apple Crisp (oatmeal topping)",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"4 cup sliced apples - sugar",
+"¾ cup packed brown sugar",
+"½ cup flour",
+"½ cup oatmeal",
+"⅓ cup butter or margarine",
+"¾ teaspoon ground cinnamon"
+]
+]
+],
+"steps": [
+"Bake 375° - 30 minutes."
+],
+"notes": [
+"The card has \"(Double)\" starred under the title. Mike thinks these amounts are probably already doubled."
+],
+"check": [],
+"photos": [
+"6454"
+],
+"alt": "Apple Crisp (oatmeal topping) Apple Crisp (Double)",
+"copies": [],
+"see": [
+"apple-crisp-cinnamon-candy-topping"
+],
+"th": [
+4,
+7
+]
+},
+{
+"id": "apple-dumplings-dumplins",
+"t": "Apple Dumplings (\"Dumplin's\")",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 cup flour",
+"1 teaspoon baking powder",
+"½ cup shortening",
+"Pinch salt",
+"⅔ cup milk",
+"Cinnamon",
+"Butter"
+]
+],
+[
+"Syrup (margin note: \"Triple\")",
+[
+"1 cup water",
+"1 tablespoon butter",
+"1⅓ cup sugar"
+]
+]
+],
+"steps": [
+"1 hour 350°"
+],
+"notes": [
+"The card gives no assembly steps, and apples are not listed."
+],
+"check": [],
+"photos": [
+"6362"
+],
+"alt": "Apple Dumplin's Apple Dumplings (\"Dumplin's\")",
+"copies": [],
+"see": [],
+"th": [
+8,
+1
+]
+},
+{
+"id": "chocolate-cake-miracle-whip",
+"t": "Chocolate Cake (Miracle Whip)",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 cup sugar",
+"2 cups sifted flour",
+"2 teaspoons soda",
+"4 tablespoons cocoa",
+"Pinch salt",
+"1 cup Miracle Dressing",
+"1 cup cold water",
+"1 teaspoon vanilla"
+]
+]
+],
+"steps": [
+"[Sugar, flour, soda, cocoa, salt:] sift.",
+"Add 1 cup Miracle Dressing, 1 cup cold water, 1 teaspoon vanilla.",
+"Bake 350 30-35 minutes 9 inch or over."
+],
+"notes": [
+"A second column of larger amounts is written at the right, in the same order: 1½, 2½, 2½, 6, 1 [sugar, flour, soda, cocoa, salt] and 1½, 1½, 1½ [dressing, water, vanilla]."
+],
+"check": [],
+"photos": [
+"6382"
+],
+"alt": "Chocolate Cake (Miracle Whip Dressing) Chocolate Cake (Miracle Whip)",
+"copies": [],
+"see": [],
+"th": [
+8,
+2
+]
+},
+{
+"id": "cool-fruit-tart",
+"t": "Cool Fruit Tart",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 cups Bisquick baking mix",
+"⅓ cup sugar",
+"⅓ cup margarine or butter, softened",
+"1 egg",
+"1 package 3-ounce cream cheeze, softened",
+"⅓ cup sugar",
+"1 teaspoon vanilla",
+"¾ cup chilled whipping cream",
+"Assorted fruits",
+"½ cup apple jelly, melted"
+]
+]
+],
+"steps": [
+"Heat oven to 375°.",
+"Mix Bisquick and ⅓ cup sugar, cut in margarine until crumbly. Mix in egg, until soft dough forms. Pat dough in 12 inch pizza pan.",
+"Bake until edges begin to brown, 10-12 minutes. Cool.",
+"Beat cream cheeze, ⅓ cup sugar and the vanilla in small bowl on low speed until smooth. Beat in whipping cream on medium speed until stiff peeks form.",
+"Spread on crust till ¼ inch of rim, arrange fruits on top, brush with jelly. Refrigerate at least 2 hours."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6477"
+],
+"alt": "Cool Fruit Tart",
+"copies": [],
+"see": [],
+"th": [
+2,
+9
+]
+},
+{
+"id": "cream-filling",
+"t": "Cream Filling",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"⅓ cup sugar",
+"3 tablespoon flour",
+"¼ teaspoon salt",
+"1¼ cup milk",
+"1 beaten egg",
+"1 tablespoon butter",
+"1 teaspoon vanilla"
+]
+]
+],
+"steps": [
+"In saucepan combine sugar, flour, and salt. Mix milk in! Cook until a boil then 2 more minutes longer.",
+"Stir hot mixture into the beaten egg. Return to saucepan. Cook until it just starts to boil.",
+"Stir in butter and vanilla. Cover and cool. Don't stir while cooling."
+],
+"notes": [
+"Photographed just before the Cream Puffs card, in the same hand."
+],
+"check": [],
+"photos": [
+"6423",
+"6424"
+],
+"alt": "Cream Filling",
+"copies": [],
+"see": [
+"cream-puffs"
+],
+"th": [
+1,
+5
+]
+},
+{
+"id": "cream-puffs",
+"t": "Cream Puffs",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"½ cup butter or margarine",
+"1 cup boiling water",
+"1 cup flour",
+"¼ teaspoon salt",
+"4 eggs"
+]
+]
+],
+"steps": [
+"Melt butter in boiling water, add salt and flour and continue to cook until ball forms.",
+"Let cool slightly then add eggs one by one beating after each till smooth.",
+"Drop by heaping tablespoon 3 inches apart. Bake 400 till golden brown. 30 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6425",
+"6426"
+],
+"alt": "Cream Puffs",
+"copies": [],
+"see": [
+"cream-filling"
+],
+"th": [
+2,
+5
+]
+},
+{
+"id": "earthquake-cake",
+"t": "Earthquake Cake",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Layer 1",
+[
+"1 cup chopped nuts",
+"1 cup cocoanut"
+]
+],
+[
+"Layer 2",
+[
+"1 German chocolate cake mix"
+]
+],
+[
+"Layer 3",
+[
+"1 pound powder sugar",
+"1 stick margarine - melted in microwave",
+"1 (8-ounce) cream cheese - softened",
+"1 teaspoon vanilla"
+]
+]
+],
+"steps": [
+"Grease and flour cake pan. [Nuts, cocoanut:] sprinkle on bottom of pan.",
+"[Cake mix:] mix according to package. Pour over nuts and cocoanut.",
+"[Layer 3:] mix all together and spoon evenlly over cake mix.",
+"Bake at 350° for 45 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6478"
+],
+"alt": "Earthquake Cake",
+"copies": [],
+"see": [],
+"th": [
+3,
+9
+]
+},
+{
+"id": "heavenly-dirt",
+"t": "Heavenly Dirt",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 (8-ounce) cream cheese",
+"2 cups powdered sugar",
+"2 (3½-ounce) packages instant vanilla pudding",
+"1 (24-ounce) Cool Whip",
+"3 cups milk",
+"1 package Oreos (1¼ pounds)"
+]
+]
+],
+"steps": [
+"Beat cream cheese and powdered sugar, beat pudding and milk till thick. Add Cool Whip and powdered sugar mixture.",
+"Crush Oreos in food processor. Chill overnight.",
+"Layer mixture in bowl finishing with Oreo's. Place artificial flowers in top, serve with shovel."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6432"
+],
+"alt": "Heavenly Dirt",
+"copies": [],
+"see": [
+"fruit-dip"
+],
+"th": [
+7,
+5
+]
+},
+{
+"id": "ho-ho-cake",
+"t": "Ho Ho Cake",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"1st layer",
+[
+"1 box deep dark chocolate cake mix"
+]
+],
+[
+"2nd - Cream filling",
+[
+"1¼ cup milk and 3 tablespoons flour (or 1 cup milk and 2 tablespoons cornstarch)",
+"1 cup sugar",
+"½ cup margarine",
+"½ cup Crisco",
+"1 teaspoon vanilla"
+]
+],
+[
+"3rd",
+[
+"1 softened stick margarine",
+"1 egg",
+"Cocoa mixture: either 3 packages Chocolate-Bake or 9 tablespoons cocoa mixed with 3 tablespoons melted margarine",
+"1½ cup powdered sugar",
+"1 teaspoon vanilla",
+"2 tablespoons water (only if needed)"
+]
+]
+],
+"steps": [
+"[Mix] prepared to directions. Bake in 10 x 15 jelly-roll pan. Cool completely.",
+"[Milk and flour:] cook over low heat or in microwave till thick and creamy. Cool completely.",
+"Add: 1 cup sugar, ½ cup margarine and ½ cup Crisco that has been beaten together till fluffy.",
+"Add: 1 teaspoon vanilla and beat 1 minute longer. Spread on cake and refrigerate over night.",
+"1 softened stick margarine beaten with 1 egg and cocoa mixture.",
+"Add 1½ cup powdered sugar, 1 teaspoon vanilla and 2 tablespoons water (only if needed).",
+"Spread on cake and refrigerate at least 2 hours."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6416",
+"6417"
+],
+"alt": "Ho Ho Cake",
+"copies": [],
+"see": [],
+"th": [
+8,
+4
+]
+},
+{
+"id": "homemade-ice-cream",
+"t": "Homemade Ice Cream",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 quart milk",
+"2 cups sugar",
+"¼ cup flour",
+"½ teaspoon salt",
+"4 eggs slightly beaten",
+"1 tablespoon vanilla",
+"1½ quarts of half and half or light cream"
+]
+]
+],
+"steps": [
+"Scald milk.",
+"Mix sugar, flour, salt in small bowl. Add enough hot milk to dry ingredients till thin paste.",
+"Stir paste into hot milk. Cook over low stirring constantly unil thickens, 15 minutes.",
+"Add enough hot mixture to eggs whisking constantly and put back in pan and cook on low heat till boils.",
+"Cool quickly in refrigerator - add your half and half and vanilla. Pour into ice cream freezer ⅔ full."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6479"
+],
+"alt": "Homemade Ice Cream",
+"copies": [
+"homemade-ice-cream-untitled-page"
+],
+"see": [],
+"th": [
+4,
+9
+]
+},
+{
+"id": "homemade-ice-cream-untitled-page",
+"t": "Homemade Ice Cream (untitled page)",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 quart milk",
+"2 cup sugar",
+"¼ cup flour",
+"½ teaspoon salt",
+"4 egg - slightly beaten",
+"1 tablespoon vanilla",
+"1½ quarts half and half or light cream"
+]
+]
+],
+"steps": [
+"Scald milk.",
+"Mix sugar, flour, salt in small bowl. Add enough hot milk to dry ingredients till thin paste.",
+"Stir paste into hot milk. Cook over low stirring constantly until thickens, 15 minutes.",
+"Add hot mixture to eggs and put back in pan. Cook low heat [\"until\" is crossed out].",
+"Cool quickly in refrigerator and then add cream and vanilla. Pour into freezer ⅔ full."
+],
+"notes": [
+"No title on this page. It is the same recipe as Homemade Ice Cream (photo 6479), which also says how long to cook after the eggs go in (\"till boils\")."
+],
+"check": [],
+"photos": [
+"6452"
+],
+"alt": "Homemade Ice Cream (untitled page) Untitled: cooked custard ice cream",
+"copies": [
+"homemade-ice-cream"
+],
+"see": [],
+"th": [
+2,
+7
+]
+},
+{
+"id": "ice-cream-dessert",
+"t": "Ice Cream Dessert",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"55 Ritz crackers",
+"2 tablespoons sugar",
+"¼ cup butter",
+"½ gallon ice cream",
+"2 packages instant pudding",
+"1½ cup milk",
+"Cool Whip"
+]
+]
+],
+"steps": [
+"[Crackers, sugar, butter:] press in a pan.",
+"Beat ½ gallon ice cream, 2 packages instant pudding, 1½ cup milk. Pour on crackers.",
+"Freeze. Top with Cool Whip."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6427"
+],
+"alt": "Ice Cream Dessert Ice Cream Desert",
+"copies": [],
+"see": [],
+"th": [
+3,
+5
+]
+},
+{
+"id": "judys-pudding-dessert",
+"t": "Judy's Pudding Dessert",
+"c": "Cakes and desserts",
+"frm": "Judy",
+"makes": "",
+"ing": [
+[
+"1st layer",
+[
+"½ cup margarine",
+"1 cup flour",
+"½ cup chopped walnuts"
+]
+],
+[
+"2nd layer",
+[
+"8 ounces cream cheese",
+"1 cup powdered sugar",
+"8 ounces Cool Whip"
+]
+],
+[
+"3rd layer",
+[
+"2 box instant pudding, banana, and sliced banana's",
+"Cool Whipp and chopped nuts, for top"
+]
+],
+[
+"For chocolate",
+[
+"1st layer as described",
+"2nd layer: ½ jar peanut butter, ½ Cool Whip",
+"3rd layer: 2 boxes chocolate pudding (instant)",
+"Cool Whip, for top"
+]
+]
+],
+"steps": [
+"1st: Smash, press in 9 x 13 pan. Bake at 350° - 8 minutes or light brown.",
+"2nd: Beat and spread in pan when 1st layer cool.",
+"3rd: [Pudding and bananas.] Top with Cool Whipp and chopped nuts.",
+"For chocolate: Mix 1st layer as described. 2nd layer, half peanut butter and half Cool Whip, mix and spread. 3rd layer, chocolate pudding. Top with Cool Whip."
+],
+"notes": [
+"No milk amount is given for the pudding."
+],
+"check": [],
+"photos": [
+"6490"
+],
+"alt": "Judy's Pudding Dessert",
+"copies": [],
+"see": [],
+"th": [
+0,
+10
+]
+},
+{
+"id": "melt-in-your-mouth-blueberry-coffee-cake",
+"t": "Melt in Your Mouth Blueberry Coffee Cake",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1½ cup flour",
+"1 teaspoon baking powder",
+"½ teaspoon salt",
+"2 eggs, separated",
+"½ cup shortening",
+"1 cup sugar",
+"⅓ cup milk",
+"1 teaspoon lemon juice",
+"1½ cup floured blueberries"
+]
+],
+[
+"Topping",
+[
+"5 tablespoons sugar",
+"1 teaspoon cinnamon"
+]
+]
+],
+"steps": [
+"[Flour, baking powder, salt:] sift together.",
+"Separate 2 eggs. Beat egg whites till stiff. Set aside.",
+"[Shortening and sugar:] cream together, add egg yolks and beat well.",
+"Add dry ingredients alternately with milk. Fold in egg whites, lemon juice, then the blueberries.",
+"5 tablespoons sugar, 1 teaspoon cinnamon: sprinkle on top of batter or if bundt pan - on bottom.",
+"Bake 350° - 30 minutes or till toothpick comes out clean and top is brown. 9 x 9 pan or bundt pan - greased."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6386",
+"6387"
+],
+"alt": "Melt in Your Mouth Blueberry Coffee Cake",
+"copies": [],
+"see": [],
+"th": [
+11,
+2
+]
+},
+{
+"id": "old-fashioned-bread-pudding",
+"t": "Old Fashioned Bread Pudding",
+"c": "Cakes and desserts",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"4 slices buttered toast - cut into squares",
+"2 eggs slightly beaten",
+"¼ cup plus 4 teaspoons sugar",
+"¼ teaspoon salt",
+"2 cups milk",
+"1 teaspoon vanilla",
+"¼ teaspoon cinnamon"
+]
+]
+],
+"steps": [
+"Pour toast squares into greased baking dish. Pour over toast a mixture of eggs, ¼ cup sugar, salt and milk and vanilla. Let stand 10 minutes.",
+"Sprinkle with remainder of sugar and cinnamon.",
+"Bake 350 for 30 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6489"
+],
+"alt": "Old Fashioned Bread Pudding",
+"copies": [],
+"see": [],
+"th": [
+11,
+9
+]
+},
+{
+"id": "pumpkin-roll",
+"t": "Pumpkin Roll",
+"c": "Cakes and desserts",
+"frm": "Sharina",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3 eggs - warmed",
+"1 cup sugar",
+"¾ cup flour",
+"⅔ cup pumpkin",
+"1 teaspoon baking powder",
+"2 teaspoons cinnamon",
+"½ teaspoon nutmeg",
+"1 teaspoon pumpkin pie spice",
+"½ teaspoon salt",
+"1 teaspoon vanilla",
+"1 cup chopped nuts"
+]
+],
+[
+"Filling",
+[
+"1 cup powdered sugar",
+"1 (8-ounce) cream cheese",
+"6 tablespoons soft butter",
+"½ teaspoon vanilla"
+]
+]
+],
+"steps": [
+"Beat eggs till yellow. Add all ingredients except flour. Then add flour. Pour into waxed paper pan. Top with nuts and bake 375° 15 minutes.",
+"Turn out onto a powdered sugar tea towel and roll loosely. Cool almost completely and unroll and fill.",
+"Beat all together."
+],
+"notes": [
+"Hints - Pam the pan, then lay wax paper and Pam again."
+],
+"check": [],
+"photos": [
+"6366",
+"6367"
+],
+"alt": "Pumpkin Roll (Sharina's) Pumpkin Roll",
+"copies": [],
+"see": [],
+"th": [
+11,
+1
+]
+},
+{
+"id": "rhondas-pound-cake",
+"t": "Rhonda's Pound Cake",
+"c": "Cakes and desserts",
+"frm": "Rhonda",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3 sticks margarine",
+"3 cups sugar",
+"5 eggs",
+"3 cups flour",
+"⅞ can gingerale or similar soda",
+"1 teaspoon vanilla",
+"½ teaspoon lemon extract"
+]
+]
+],
+"steps": [
+"Cream [margarine and sugar]. Add 5 eggs - 1 at a time.",
+"Flour alternately with ⅞ can gingerale or similar soda. [Vanilla, lemon extract.]",
+"2 greased and floured loaf pans. Bake 275° about 1½ hour. Cool in pans."
+],
+"notes": [
+"Good for shortcake."
+],
+"check": [],
+"photos": [
+"6345"
+],
+"alt": "Rhonda's Pound Cake",
+"copies": [],
+"see": [],
+"th": [
+9,
+0
+]
+},
+{
+"id": "apple-squares",
+"t": "Apple Squares",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3 cups flour",
+"1½ teaspoons salt",
+"1¼ cups Crisco",
+"1 egg yolk",
+"⅔ cup milk + 2 tablespoons",
+"3 cups rice krispies - crushed",
+"Apples",
+"Sugar and cinnamon",
+"1 egg white, beaten"
+]
+]
+],
+"steps": [
+"[Flour, salt, Crisco:] mix like pie dough.",
+"[Egg yolk, milk:] add to pie mixture. Divide into 2 balls.",
+"3 cups rice krispies - crushed. Apples. Sugar and cinnamon.",
+"1 egg white beaten, spread on top dough and sprinkle with sugar.",
+"Bake 350° 45 - 1 hour."
+],
+"notes": [
+"Written as a list of layers: dough, crushed cereal, apples, sugar and cinnamon, top dough, egg white. Pan size and number of apples are not given."
+],
+"check": [],
+"photos": [
+"6364",
+"6365"
+],
+"alt": "Apple Squares",
+"copies": [
+"apple-sheet-pie-moms"
+],
+"see": [],
+"th": [
+10,
+1
+]
+},
+{
+"id": "butter-pecan-turtle-cookies",
+"t": "Butter Pecan Turtle Cookies",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "3-4 dozen bars",
+"ing": [
+[
+"Crust",
+[
+"2 cups all-purpose flour",
+"1 cup firmly packed brown sugar",
+"½ cup butter (softened)"
+]
+],
+[
+"Caramel Layer",
+[
+"⅔ cup butter",
+"½ cup firmly packed brown sugar",
+"1 cup whole pecan halves (not chopped)",
+"1 cup milk chocolate chips"
+]
+]
+],
+"steps": [
+"Preheat oven 350°. In 3-quart bowl combine crust ingredients. Mix at medium speed, scraping sides of bowl often, 2-3 minutes or until well mixed and particles are fine. Pat firmly into ungreased 13 x 9x2 inch pan.",
+"Sprinkle pecans evenly over unbaked crust. Prepare caramel layer; pour evenly over pecans and crust.",
+"Caramel layer: Combine brown sugar and butter. Cook over medium heat, stirring CONSTANTLY until entire surface begins to boil. Boil ½ to 1 minute, stirring CONSTANTLY.",
+"Bake at 350° for 18-22 minutes, or until crust is light brown and caramel layer is bubbly. Remove from oven.",
+"Immediately sprinkle with chips (melt 2-3 minutes) Do not spread chips - swirl. Cool completely; cut into 3-4 dozen bars."
+],
+"notes": [
+"On the card the caramel layer directions come last."
+],
+"check": [],
+"photos": [
+"6398",
+"6399"
+],
+"alt": "Butter Pecan Turtle Cookies",
+"copies": [],
+"see": [],
+"th": [
+7,
+3
+]
+},
+{
+"id": "chocolate-gobbs-donnas-card",
+"t": "Chocolate Gobbs (Donna's card)",
+"c": "Cookies and bars",
+"frm": "Donna",
+"makes": "",
+"ing": [
+[
+"",
+[
+"½ cup shortening",
+"1 cup sugar",
+"½ cup sour milk",
+"1 teaspoon soda",
+"1 egg",
+"1½ cup flour",
+"½ cup cocoa",
+"⅓ cup coffee (½ is crossed out)",
+"1 teaspoon vanilla"
+]
+],
+[
+"Icing",
+[
+"2 tablespoons cake flour",
+"½ cup milk",
+"¼ cup shortening",
+"¼ cup butter",
+"½ cup sugar + ½ powdered sugar (the powdered sugar was added in pencil)",
+"1 teaspoon vanilla"
+]
+]
+],
+"steps": [
+"350° 10 minutes",
+"[Cake flour, milk:] heat to boiling, stirring constantly. Set aside to luke warm.",
+"Beat [shortening, butter, sugar]. Cream till fluffy. Add custard and 1 teaspoon vanilla. Beat at low speed 5 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6392",
+"6393"
+],
+"alt": "Chocolate Gobbs (first copy) Chocolate Gobbs (Donna's card)",
+"copies": [
+"chocolate-gobbs-second-card"
+],
+"see": [],
+"th": [
+3,
+3
+]
+},
+{
+"id": "chocolate-gobbs-second-card",
+"t": "Chocolate Gobbs (second card)",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"½ cup shortening",
+"1 cup sugar",
+"½ cup sour milk",
+"1 teaspoon soda",
+"1 egg",
+"1½ cup flour",
+"½ cup cocoa",
+"⅓ cup coffee",
+"1 teaspoon vanilla"
+]
+],
+[
+"Icing",
+[
+"2 tablespoons cake flour",
+"½ cup milk",
+"¼ cup shortening",
+"¼ cup butter",
+"½ cup sugar",
+"1 teaspoon vanilla"
+]
+]
+],
+"steps": [
+"350° 10 minutes",
+"[Cake flour, milk:] heat to boiling, stirring constantly. Set aside to lukewarm.",
+"Beat [shortening, butter, sugar]. Cream till fluffy. Add custard and 1 teaspoon vanilla. Beat at low speed 5 minutes."
+],
+"notes": [
+"A clean copy of Donna's card (photo 6392), without the pencilled powdered sugar."
+],
+"check": [],
+"photos": [
+"6394",
+"6395"
+],
+"alt": "Chocolate Gobbs (second card) Chocolate Gobbs (second copy)",
+"copies": [
+"chocolate-gobbs-donnas-card"
+],
+"see": [],
+"th": [
+4,
+3
+]
+},
+{
+"id": "clothes-pin-cookies",
+"t": "Clothes Pin Cookies",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Dough",
+[
+"1 pound Crisco (2 cups) (use ½ cup in dough, 1½ cups left for rolling)",
+"3 cups sifted flour",
+"2 tablespoons sugar",
+"2 egg yolks",
+"1¼ cups water"
+]
+],
+[
+"Filling",
+[
+"4 tablespoons flour",
+"1¼ cups milk",
+"¾ cup Crisco",
+"¾ cup margarine",
+"1½ cups sugar",
+"½ teaspoon vanilla"
+]
+]
+],
+"steps": [
+"Beat egg yolks, [add] water, mix together.",
+"1st. Add sugar to flour and cut in like pastery ½ cup Crisco. Add the yolk and water to the dry mix, beat till all forms a sticky dough. Cover and set in refrigerator for 1 hour.",
+"Now you take the dough out, roll in rectangle, cover with ½ cup Crisco. Each time you fold it to a square shape like the example. Each time you cover, refrigerate and wait 1 hour, then reroll, cover ½ cup Crisco.",
+"When all the Crisco is used - refrigerate overnight.",
+"Next day: when ready to roll for cookies you [use] sifted powder sugar for covering board. Cut the dough in ¼ sections and work with 1 section only at a time. Roll out, cut in strips and wrap loosely around clothe pin.",
+"10 minutes should bake these at 350° or 375°. Check first pan. Then when removing from oven place cookies on sheet of wax paper and remove from pins right away. Clean pans each time you use them. Fill and dust with powder sugar.",
+"Filling, 1st: mix 4 tablespoons flour, 1¼ cups milk. Cook over low heat till pastey. Cool well, add to 2nd mix.",
+"[2nd:] Crisco and margarine, beat together, add 1½ cups sugar, mix well with mixer. Add the cooled [flour mix] and beat for 10 minutes or until creamy - smooth. Add ½ teaspoon vanilla. Fill cookies.",
+"Refrigerate till ready to eat. These freeze also."
+],
+"notes": [
+"The steps say to fold the dough \"like the example\", but the drawing is missing from Mom's pages."
+],
+"check": [],
+"photos": [
+"6455",
+"6456"
+],
+"alt": "Clothes Pin Cookies (full recipe) Clothes Pin Cookies",
+"copies": [],
+"see": [
+"clothes-pin-cookies-nellie-blairs"
+],
+"th": [
+5,
+7
+]
+},
+{
+"id": "clothes-pin-cookies-nellie-blairs",
+"t": "Clothes Pin Cookies (Nellie Blair's)",
+"c": "Cookies and bars",
+"frm": "Nellie Blair",
+"makes": "",
+"ing": [
+[
+"",
+[
+"4 cups flour",
+"1 teaspoon baking powder",
+"1½ cups margarine (3 sticks)",
+"1 cup sour cream",
+"2 egg yolks",
+"1 whole egg",
+"1 teaspoon vanilla",
+"½ cup powdered sugar, for rolling"
+]
+],
+[
+"Filling",
+[
+"½ cup shortening",
+"½ cup margarine",
+"1 cup sugar",
+"1 egg white",
+"2 teaspoons vanilla",
+"½ cup hot milk (\"water\" is crossed out)"
+]
+]
+],
+"steps": [
+"[Egg yolks, egg, vanilla:] beat and add to sour cream. Add to flour mixture.",
+"Makes 4 balls. Roll out on ½ cup powdered sugar and roll to 10 x 15 x 1 inch strips. Cut in half. Bake on greased cookie sheet. Bake 350° - 12 minutes.",
+"[Filling:] Cream shortening and sugar. Beat well. Add egg white and vanilla. Beat well. Add hot milk 1 tablespoon at a time. Beat til creamy."
+],
+"notes": [
+"The filling uses a raw egg white."
+],
+"check": [],
+"photos": [
+"6473"
+],
+"alt": "Clothes Pin Cookies (Nellie Blair)",
+"copies": [],
+"see": [
+"clothes-pin-cookies"
+],
+"th": [
+10,
+8
+]
+},
+{
+"id": "cracker-cookies-like-kit-kat",
+"t": "Cracker Cookies (like Kit Kat)",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 box Keebler Club crackers",
+"1 cup crushed grahmu crakers [graham crackers]",
+"1 stick margarine",
+"⅓ cup milk",
+"¾ cup brown sugar",
+"½ cup white sugar",
+"⅔ cup chunky peanut butter",
+"1 cup chocolate chips"
+]
+]
+],
+"steps": [
+"Layer ½ cracker on large cookie sheet.",
+"[Graham crackers, margarine, milk, brown sugar, white sugar:] boil 5 minutes. Pour over crackers and spread.",
+"Add layer ½ box crackers.",
+"Melt ⅔ cup chunky peanut butter, 1 cup chocolate chips. Spread on top and cool. Cut in squares."
+],
+"notes": [
+"\"Evaporated milk\" is crossed out on the back."
+],
+"check": [],
+"photos": [
+"6487",
+"6488"
+],
+"alt": "Cracker Cookies (Like Kit-Kat) Cracker Cookies (like Kit Kat)",
+"copies": [],
+"see": [],
+"th": [
+10,
+9
+]
+},
+{
+"id": "nut-horns",
+"t": "Nut Horns",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"5 cups flour",
+"1 pound margarine",
+"½ cup sugar",
+"1 cup sour cream",
+"3 egg yolks",
+"3 packages dry yeast",
+"½ cup milk",
+"1 tablespoon sugar"
+]
+],
+[
+"Filling",
+[
+"2 pounds walnuts",
+"1 cup sugar",
+"Milk to moisten"
+]
+]
+],
+"steps": [
+"[Flour, margarine, sugar:] mix like pie dough.",
+"[Yeast:] ½ cup milk, warm it and 1 tablespoon sugar and the yeast.",
+"Mix all together with doug[h] hooks. Roll out with powdered sugar and flour.",
+"Cut into squares 2 inch. Fill with filling and roll - seam side down on parchment paper.",
+"Bake 350° to 375° for 20 minutes."
+],
+"notes": [
+"The card is unsure of the temperature: it says \"375-? 350\". Mike chose the range."
+],
+"check": [],
+"photos": [
+"6470"
+],
+"alt": "Nut Horns",
+"copies": [],
+"see": [],
+"th": [
+7,
+8
+]
+},
+{
+"id": "orange-delight-cookies",
+"t": "Orange Delight Cookies",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "3½ dozen",
+"ing": [
+[
+"",
+[
+"¾ cup Crisco",
+"1½ cups brown sugar",
+"2 eggs",
+"1 teaspoon vanilla",
+"1½ teaspoons grated orange rind",
+"½ cup sour milk",
+"½ teaspoon soda",
+"3 cups flour",
+"1½ teaspoons baking powder",
+"¼ teaspoon salt",
+"¾ cup nuts, optional"
+]
+],
+[
+"Topping",
+[
+"1½ teaspoons grated orange rind",
+"⅓ cup orange juice",
+"1 cup sugar"
+]
+]
+],
+"steps": [
+"Drop [cookies]. 350° 10-12 minutes.",
+"Immediately after taking from the oven spread with following: [topping]."
+],
+"notes": [
+"I usually double the cookie receipe and only 1 topping receipe."
+],
+"check": [],
+"photos": [
+"6408",
+"6409"
+],
+"alt": "Orange Delight Cookies",
+"copies": [],
+"see": [],
+"th": [
+3,
+4
+]
+},
+{
+"id": "peanut-butter-blossoms",
+"t": "Peanut Butter Blossoms",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"½ cup shortening",
+"½ cup sugar",
+"½ cup brown sugar",
+"½ cup peanut [butter]",
+"2 tablespoons milk",
+"1¾ cup flour",
+"1 teaspoon soda",
+"½ teaspoon salt",
+"1 teaspoon vanilla",
+"1 egg (added in pencil)",
+"Candy"
+]
+]
+],
+"steps": [
+"Mix.",
+"Bake 375° for 8 minutes. Put candy. Bake 2-5 minutes longer."
+],
+"notes": [
+"The card says \"½ C Peanut\"; the title makes it peanut butter."
+],
+"check": [],
+"photos": [
+"6400"
+],
+"alt": "Peanut Butter Blossoms",
+"copies": [],
+"see": [],
+"th": [
+8,
+3
+]
+},
+{
+"id": "pecan-tassies",
+"t": "Pecan Tassies",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3 ounces cream cheese",
+"½ cup margarine",
+"1 cup flour",
+"2 eggs",
+"1½ cup brown sugar",
+"Salt",
+"2 tablespoons melted butter",
+"1 teaspoon vanilla",
+"Pecans"
+]
+]
+],
+"steps": [
+"[Cream cheese, margarine, flour:] mix like pie dough. (Fit in cup cake pans.)",
+"Whip 2 eggs - 1½ cup brown sugar, salt, 2 tablespoons melted butter, 1 teaspoon vanilla.",
+"Grind pecans and put in bottom of crust. Fill with filling. Bake in 350° oven about ½ hour until brown."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6420"
+],
+"alt": "Pecan Tassies (\"Pecan Tussey's\") Pecan Tussey's",
+"copies": [],
+"see": [],
+"th": [
+10,
+4
+]
+},
+{
+"id": "potato-chip-cookies",
+"t": "Potato Chip Cookies",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 sticks margarine",
+"½ cup sugar",
+"1½ cups flour",
+"1 teaspoon vanilla",
+"1 cup crushed potato chips",
+"½ cup ground pecans (optional)",
+"Powdered sugar"
+]
+]
+],
+"steps": [
+"Mix all ingredients and drop by teaspoonsful on ungreased cookie sheet. Flatten with fork.",
+"Bake 12 to 15 minutes 350°. When cool dust with powdered sugar."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6421"
+],
+"alt": "Potato Chip Cookies",
+"copies": [],
+"see": [],
+"th": [
+11,
+4
+]
+},
+{
+"id": "russian-teacakes",
+"t": "Russian Teacakes",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 cup shortening",
+"½ cup sifted powdered sugar",
+"1 teaspoon vanilla",
+"2¼ cup flour",
+"¼ teaspoon salt",
+"¾ cup nuts",
+"Powdered sugar, for rolling"
+]
+]
+],
+"steps": [
+"Mix [shortening, powdered sugar, vanilla]. Sift [flour, salt]. [Nuts.]",
+"Chill and roll in balls. Ungreased sheet 2½ inches apart.",
+"Bake until set but not brown 400° 10-12 minutes. Roll in powdered sugar and again when cold."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6412"
+],
+"alt": "Russian Teacakes",
+"copies": [],
+"see": [],
+"th": [
+5,
+4
+]
+},
+{
+"id": "snickerdoodles",
+"t": "Snickerdoodles",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "5 dozen",
+"ing": [
+[
+"",
+[
+"2¾ cups sifted flour",
+"2 teaspoons cream of tarter",
+"1 teaspoon baking soda",
+"½ teaspoon salt",
+"1 cup soft shortening",
+"1½ cups granulated sugar",
+"2 eggs, unbeaten",
+"2 tablespoons granulated sugar",
+"2 teaspoons cinnamin",
+"1 teaspoon vanilla"
+]
+]
+],
+"steps": [
+"Sift together flour, cream of tarter, baking soda, and salt.",
+"With mixer or spoon, thoroughly mix together shortening with 1½ cups sugar and eggs until very light and fluffy. At low speed beat in flour mixture and vanilla until batter is doughlike. Chill until easy to handle.",
+"Heat oven to 400°. Form dough into walnut sized balls. Roll in 2 tablespoons sugar and cinnamin, mixed. Place 2 inches apart on ungreased cookie sheet. Bake 8-10 minutes or until done."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6472"
+],
+"alt": "Snicker Doodles Snickerdoodles",
+"copies": [],
+"see": [],
+"th": [
+9,
+8
+]
+},
+{
+"id": "unbaked-cookies-turds",
+"t": "Unbaked Cookies (Turds!)",
+"c": "Cookies and bars",
+"frm": "",
+"makes": "5½ dozen",
+"ing": [
+[
+"",
+[
+"2 cup powdered sugar",
+"1½ cup chunk peanut butter - 12 ounces",
+"1 cup walnuts - chopped fine",
+"2 cup dates, cut fine (1 pound)",
+"2 tablespoons melted butter"
+]
+],
+[
+"Topping",
+[
+"1 large package of chocolate chips",
+"½ cake parafin"
+]
+]
+],
+"steps": [
+"Mix together peanut butter and butter. Work in grind dates - powdered sugar and grind nuts. Shape in 2 inch rolls and chill.",
+"Melt 1 large package of chocolate chips, ½ cake parafin over low heat. Dip and place on wax paper."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6388",
+"6389"
+],
+"alt": "Unbaked Cookies - Turds! Unbaked Cookies (\"Turds!\")",
+"copies": [],
+"see": [],
+"th": [
+0,
+3
+]
+},
+{
+"id": "candied-pecans",
+"t": "Candied Pecans",
+"c": "Candy and icings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 egg whites",
+"2 tablespoons cold water",
+"2 pounds of pecans",
+"2 cups sugar",
+"½ cup brown sugar",
+"2 teaspoons cinnamon",
+"1 teaspoon salt",
+"4 tablespoons melted butter (2 tablespoons per cookie sheet)"
+]
+]
+],
+"steps": [
+"Beat 2 egg whites and 2 tablespoons cold water until stiff peaks form.",
+"Add 2 pounds of pecans to egg white mixture and cover pecans completely.",
+"In separate bow[l], mix together 2 cups sugar, ½ cup brown sugar, 2 teaspoons cinnamon and 1 teaspoon salt.",
+"Stir sugar mixture into pecan/egg mixture.",
+"On 2 cookie sheets, spread 2 tablespoons melted butter on each sheet (4 tablespoons butter total).",
+"Spread pecans onto cookie sheets.",
+"Bake 1 hour at 275°, stirring and turning every 15 minutes."
+],
+"notes": [
+"The card is written as steps only; the ingredient list was pulled out of them."
+],
+"check": [],
+"photos": [
+"6355"
+],
+"alt": "Candied Pecans",
+"copies": [],
+"see": [],
+"th": [
+3,
+1
+]
+},
+{
+"id": "caramel-corn",
+"t": "Caramel Corn",
+"c": "Candy and icings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"15 cups popped corn",
+"½ cup butter",
+"1 cup brown sugar",
+"¼ cup light corn syrup",
+"½ teaspoon salt",
+"½ teaspoon soda"
+]
+]
+],
+"steps": [
+"15 cups popped corn divided into two 13 x 9 inch ungreased pans.",
+"[Butter, brown sugar, corn syrup, salt:] bring to boil - continue for 5 minutes stirring occasionally. Take off heat. Add ½ teaspoon soda and stir until foamy.",
+"Divide between 2 pans. Stir. Bake in 200° oven for 1 hour. Stirring every 15 minutes."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6375",
+"6376"
+],
+"alt": "Carmel Corn Caramel Corn",
+"copies": [],
+"see": [],
+"th": [
+4,
+2
+]
+},
+{
+"id": "caramel-topping",
+"t": "Caramel Topping",
+"c": "Candy and icings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2 tablespoons Crisco",
+"2 tablespoons butter",
+"½ cup brown sugar",
+"½ teaspoon salt",
+"2 tablespoons milk",
+"½ teaspoon vanilla",
+"½ cup coconut",
+"½ cup nuts"
+]
+]
+],
+"steps": [
+"[Crisco, butter, brown sugar, salt, milk:] bring to a boil. Add ½ teaspoon vanilla, ½ cup coconut, ½ cup nuts.",
+"Spread on cake and broil till golden brown."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6383"
+],
+"alt": "Caramel Topping Carmel Topping",
+"copies": [],
+"see": [],
+"th": [
+9,
+2
+]
+},
+{
+"id": "fudge",
+"t": "Fudge",
+"c": "Candy and icings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"5 cups sugar",
+"1½ stick margarine",
+"Pinch of salt",
+"1 can of Pet milk",
+"1 cup Peter Pan peanut butter",
+"12 ounces chocolate chip, semi sweet",
+"1 jar marshmallow cream",
+"1 teaspoon vanilla",
+"Nuts optional"
+]
+]
+],
+"steps": [
+"[Sugar, margarine, salt, milk:] bring to rolling boil. Cook 10 minutes.",
+"[Peanut butter, chips, marshmallow cream, vanilla, nuts.] Cool slightly and pour into a rectangular baking pan."
+],
+"notes": [
+"For peanut butter fudge use peanut butter chips.",
+"The card stops at \"pour into\". Mike filled in the pan."
+],
+"check": [],
+"photos": [
+"6414",
+"6415"
+],
+"alt": "Fudge",
+"copies": [],
+"see": [],
+"th": [
+7,
+4
+]
+},
+{
+"id": "harnetts-frosting",
+"t": "Harnett's Frosting",
+"c": "Candy and icings",
+"frm": "Harnett",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3½ cups powdered sugar",
+"1 cup Crisco",
+"¼ teaspoon salt",
+"1 teaspoon vanilla",
+"1 tablespoon real lemon juice",
+"Milk"
+]
+]
+],
+"steps": [],
+"notes": [
+"No milk amount or mixing steps on the page."
+],
+"check": [],
+"photos": [
+"6459"
+],
+"alt": "Frosting - Harnett's",
+"copies": [],
+"see": [],
+"th": [
+8,
+7
+]
+},
+{
+"id": "new-whipped-cream-icing",
+"t": "New Whipped Cream Icing",
+"c": "Candy and icings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 stick margarine",
+"½ cup Crisco",
+"1 teaspoon vanilla",
+"1 cup sugar",
+"3 tablespoons flour",
+"½ cup milk"
+]
+]
+],
+"steps": [
+"Cream margarine and Crisco. Add rest of ingrediants. Beat at least 10 minutes or will be sugary."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6451"
+],
+"alt": "New Whipped Cream Icing",
+"copies": [],
+"see": [],
+"th": [
+1,
+7
+]
+},
+{
+"id": "peanut-butter-frosting",
+"t": "Peanut Butter Frosting",
+"c": "Candy and icings",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"⅓ cup peanut butter",
+"1 teaspoon venilla",
+"⅓ cup milk",
+"2½ cups powdered sugar"
+]
+]
+],
+"steps": [],
+"notes": [
+"Ingredients only."
+],
+"check": [],
+"photos": [
+"6476"
+],
+"alt": "Peanut Butter Frosting",
+"copies": [],
+"see": [],
+"th": [
+1,
+9
+]
+},
+{
+"id": "easy-pickles",
+"t": "Easy Pickles",
+"c": "Canning",
+"frm": "Grandma D",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3 pounds cucumbers",
+"1 pound onions and peppers",
+"2 cups white vinegar",
+"¼ cup salt",
+"3½ cups sugar"
+]
+]
+],
+"steps": [
+"Mix in large bowl and refrigerate."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6337"
+],
+"alt": "Easy Pickles",
+"copies": [],
+"see": [],
+"th": [
+3,
+0
+]
+},
+{
+"id": "hot-mustard-sandys-fax",
+"t": "Hot Mustard (Sandy's fax)",
+"c": "Canning",
+"frm": "Sandy",
+"makes": "",
+"ing": [
+[
+"",
+[
+"50 hot peppers (banana)",
+"1 quart white vinegar",
+"1 quart French's yellow mustard",
+"3½ cups sugar",
+"1 tablespoon salt",
+"1½ cups flour",
+"1½ cups cold water"
+]
+]
+],
+"steps": [
+"Grind peppers, seeds and all.",
+"Mix peppers, mustard, vinegar, sugar and salt.",
+"Bring to a boil. After it boils add 1½ cups flour mixed with 1½ cups cold water. (Handwritten: \"Mix water and flour together!\")",
+"Bring to a boil again for 5 minutes. Stir often, put in jars that have been boiled, and the lids. Seal and let cool."
+],
+"notes": [
+"Sandy signed off, “Lots of luck, hope to see you soon.”"
+],
+"check": [],
+"photos": [
+"6464"
+],
+"alt": "Hot Mustard Hot Mustard (typed fax)",
+"copies": [
+"hot-pepper-mustard"
+],
+"safe": [
+"Home canning guidance has changed since this was written. Food thickened with flour is not considered safe to can. Refrigerate or freeze it instead.",
+"https://extension.psu.edu/foods-that-are-not-safe-to-can"
+],
+"see": [],
+"th": [
+1,
+8
+]
+},
+{
+"id": "hot-pepper-mustard",
+"t": "Hot Pepper Mustard",
+"c": "Canning",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"50 hot peppers (banana)",
+"1 quart white vinegar",
+"1 quart French's yellow mustard",
+"3½ cups sugar",
+"1 tablespoon salt",
+"1½ cup flour",
+"1½ cup cold water"
+]
+]
+],
+"steps": [
+"Grind peppers, seeds and all. Mix peppers, mustard, vinegar, sugar and salt. Bring to boil.",
+"Add 1½ cup flour mixed with 1½ cup cold water. Bring to a boil again for 5 minutes. Stir often.",
+"Put in jars that have been boiled and the lids - seal and let cool.",
+"Note: I personally like to pressure seal them."
+],
+"notes": [
+"Looks like a handwritten copy of Sandy's Hot Mustard fax (photo 6464), with the added note."
+],
+"check": [],
+"photos": [
+"6469"
+],
+"alt": "Hot Pepper Mustard",
+"copies": [
+"hot-mustard-sandys-fax"
+],
+"safe": [
+"Home canning guidance has changed since this was written. Food thickened with flour is not considered safe to can. Refrigerate or freeze it instead.",
+"https://extension.psu.edu/foods-that-are-not-safe-to-can"
+],
+"see": [],
+"th": [
+6,
+8
+]
+},
+{
+"id": "hot-peppers-in-oil",
+"t": "Hot Peppers in Oil",
+"c": "Canning",
+"frm": "Joe Valentine",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 bushel hot wax peppers",
+"1 gallon white vinegar (5% acidity)",
+"1 (26-ounce) box Morton canning and pickling salt",
+"3 to 4 bulbs chopped fresh garlic",
+"1 - 2½ ounce container of oregano",
+"2 cups of oil (50% olive oil and 50% Mazola corn oil), plus more to fill the jars",
+"About a tablespoon of canned chopped garlic (store bought) per jar"
+]
+]
+],
+"steps": [
+"Wash (1) bushel hot wax peppers then chop into rings (or slice in food processor).",
+"Put into crock and fill with water until peppers just start to float.",
+"Brine mixture: In separate container, mix together (1) gallon white vinegar (5% acidity) and (1) 26-ounce box Morton canning and pickling salt.",
+"Add brine mixture to peppers (in crock) and let soak for 24 hours.",
+"Drain into pillow case, let drip for 24 hours, then return peppers to crock.",
+"Add 3 to 4 bulbs of chopped fresh garlic and (1) 2½ ounce container of oregano.",
+"Add 2 cups of oil (50% olive oil and 50% Mazola corn oil) and mix with hands (enough oil to coat peppers).",
+"Prepare pint or quart jars by boiling to sterilize.",
+"Fill halfway with peppers.",
+"Add about a tablespoon of canned chopped garlic (store bought).",
+"Fill jar with peppers (keep about an inch below the top edge to allow space for oil to cover).",
+"Fill to top with oil (make sure peppers are covered in oil). (Handwritten: \"olive and corn oil\")"
+],
+"notes": [
+"The instructions are typed; the ingredient list was pulled out of the steps."
+],
+"check": [],
+"photos": [
+"6336"
+],
+"alt": "Hot Peppers in Oil",
+"copies": [],
+"safe": [
+"Garlic and peppers kept in oil at room temperature can cause botulism. Keep them in the refrigerator or follow a current tested recipe.",
+"https://www.cdc.gov/botulism/prevention/home-canned-foods.html"
+],
+"see": [],
+"th": [
+2,
+0
+]
+},
+{
+"id": "pickled-eggs",
+"t": "Pickled Eggs",
+"c": "Canning",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"½ cup vingar",
+"¼ cup sugar",
+"Salt",
+"Hard-boiled eggs (and beets, if you like)"
+]
+]
+],
+"steps": [
+"Heat.",
+"Dissolve sugar and salt into vinegar and add hard-boiled eggs (and beets, if you like)."
+],
+"notes": [
+"The page is torn and stops after \"Heat\"; only a lone \"1\" follows. Mike filled in the eggs, the beets and the last step.",
+"The salt amount is unclear on the card: a faint mark before \"salt\" may be a \"1\", with no measure."
+],
+"check": [],
+"photos": [
+"6460"
+],
+"alt": "Pickled Eggs",
+"copies": [],
+"see": [],
+"th": [
+9,
+7
+],
+"safe": [
+"Keep refrigerated. Not for canning.",
+"https://nchfp.uga.edu/how/pickle/pickled-eggs"
+]
+},
+{
+"id": "wine-jelly",
+"t": "Wine Jelly",
+"c": "Canning",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"3½ cups wine",
+"½ cup fresh lemon juice",
+"1 (2 ounce) package dry pectin",
+"4½ cups white sugar"
+]
+]
+],
+"steps": [
+"Combine wine, lemon juice, and pectin - bring to boil - stir frequently.",
+"Add sugar - stir until dissolved - return to boil.",
+"Boil hard for 1 minute stirring constantly. Remove from heat.",
+"Skim foam off top.",
+"Put in jars. Leave ½ inch headspace. Tighten 2 piece lids.",
+"Process 5 minutes in boiling water bath."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6335"
+],
+"alt": "Wine Jelly",
+"copies": [],
+"see": [],
+"th": [
+1,
+0
+]
+},
+{
+"id": "shots-little-beer-and-orange-dreamcicle",
+"t": "Shots: Little Beer and Orange Dreamcicle",
+"c": "Drinks",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"Little Beer",
+[
+"Liquor 43",
+"Heavy whipping cream"
+]
+],
+[
+"Orange Dream Cycle",
+[
+"Liquor 43",
+"Orange juice"
+]
+]
+],
+"steps": [],
+"notes": [],
+"check": [],
+"photos": [
+"6341"
+],
+"alt": "Shots: Little Beer and Orange Dreamcicle Shots",
+"copies": [],
+"see": [],
+"th": [
+6,
+0
+]
+},
+{
+"id": "slush",
+"t": "Slush",
+"c": "Drinks",
+"frm": "",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 (12-ounce) can fozen [frozen] orange juice",
+"1 (12-ounce) can frozen lemonade",
+"1 cup sugar",
+"9 cups water",
+"2 cups gin, or vodka"
+]
+]
+],
+"steps": [
+"Mix altogether and freeze. Stir freqently.",
+"Scoop out some and put in glass. Top with splash of grapefruit soda (Squirt) or citrus soda (Sprite or 7-Up)."
+],
+"notes": [
+"The last line is torn on the card. Mike filled it in."
+],
+"check": [],
+"photos": [
+"6474"
+],
+"alt": "Slush",
+"copies": [],
+"see": [
+"vodka-slush"
+],
+"th": [
+11,
+8
+]
+},
+{
+"id": "vodka-slush",
+"t": "Vodka Slush",
+"c": "Drinks",
+"frm": "Darla Letcher",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 fifth of 100 proof vodka",
+"1 1 liter bottle of ginger ale (small bottle)",
+"1 large can pineapple juice",
+"2 large jars of \"no stem\" marichino cherries",
+"Squirt, to top off"
+]
+]
+],
+"steps": [
+"Dump all ingrediants into bucket. Stir, put the lid on and freeze for a couple of days.",
+"When its frozen spoon out some in a glass (about ¾ full). Then top of with some Squirt. Stir and enjoy."
+],
+"notes": [],
+"check": [],
+"photos": [
+"6338",
+"6339"
+],
+"alt": "Vodka Slush",
+"copies": [],
+"see": [
+"slush"
+],
+"th": [
+4,
+0
+]
+},
+{
+"id": "bakers-clay-1",
+"t": "Baker's Clay #1",
+"c": "Crafts (not food)",
+"frm": "Mary",
+"makes": "",
+"ing": [
+[
+"",
+[
+"1 cup water",
+"1 cup salt",
+"2 tablespoons oil",
+"2 cup flour",
+"2 tablespoons corn starch"
+]
+]
+],
+"steps": [
+"[Water, salt, oil:] bring to a boil and boil 3 minutes. Cool.",
+"Then add 2 cup flour, 2 tablespoons corn starch. Knead and cut out or form. Bake 200° for 2 hours.",
+"You can add cinnamon or food coloring.",
+"Press paper clips into dough before you bake for a hanger, or put a hole for string.",
+"Tooth picks to draw details.",
+"Paint with food coloring before you bake."
+],
+"notes": [
+"Not food: ornament dough."
+],
+"check": [],
+"photos": [
+"6410",
+"6411"
+],
+"alt": "Baker's Clay #1 Baker's Clay 1 (Mary)",
+"copies": [],
+"see": [
+"bakers-clay-2"
+],
+"th": [
+4,
+4
+]
+},
+{
+"id": "bakers-clay-2",
+"t": "Baker's Clay #2",
+"c": "Crafts (not food)",
+"frm": "Marsha",
+"makes": "",
+"ing": [
+[
+"",
+[
+"2½ cups flour",
+"1 cup salt",
+"1 cup water"
+]
+]
+],
+"steps": [
+"Knead on flour board for about 10 minutes. Bake 325° for 1 hour."
+],
+"notes": [
+"Not food: ornament dough."
+],
+"check": [],
+"photos": [
+"6413"
+],
+"alt": "Baker's Clay 2 (Marsha) Baker's Clay #2",
+"copies": [],
+"see": [
+"bakers-clay-1"
+],
+"th": [
+6,
+4
+]
+}
+],
+"size": {
+"6472": [
+1113,
+1700
+],
+"6424": [
+1700,
+1264
+],
+"6470": [
+885,
+1700
+],
+"6443": [
+1700,
+1125
+],
+"6380": [
+1700,
+1013
+],
+"6432": [
+1700,
+1117
+],
+"6482": [
+879,
+1700
+],
+"6422": [
+1700,
+1036
+],
+"6341": [
+1700,
+1123
+],
+"6360": [
+1700,
+1117
+],
+"6386": [
+1700,
+1018
+],
+"6359": [
+1700,
+1025
+],
+"6401": [
+1700,
+1116
+],
+"6481": [
+1700,
+1139
+],
+"6415": [
+1700,
+1013
+],
+"6345": [
+1700,
+1019
+],
+"6399": [
+1700,
+1039
+],
+"6356": [
+1700,
+1029
+],
+"6466": [
+1173,
+1700
+],
+"6425": [
+1700,
+1087
+],
+"6404": [
+1700,
+1031
+],
+"6441": [
+1700,
+1399
+],
+"6383": [
+1700,
+1021
+],
+"6468": [
+1332,
+1700
+],
+"6372": [
+1700,
+1028
+],
+"6491": [
+1416,
+1700
+],
+"6346": [
+1700,
+1005
+],
+"6436": [
+1214,
+1700
+],
+"6344": [
+1700,
+1170
+],
+"6452": [
+1457,
+1700
+],
+"6391": [
+1700,
+1005
+],
+"6438": [
+1191,
+1700
+],
+"6395": [
+1700,
+1025
+],
+"6471": [
+1268,
+1700
+],
+"6367": [
+1700,
+1030
+],
+"6336": [
+1347,
+1700
+],
+"6454": [
+1700,
+1055
+],
+"6384": [
+1700,
+1140
+],
+"6378": [
+1700,
+1035
+],
+"6370": [
+1700,
+1020
+],
+"6439": [
+1411,
+1700
+],
+"6462": [
+1240,
+1700
+],
+"6377": [
+1700,
+1025
+],
+"6437": [
+1217,
+1700
+],
+"6469": [
+1342,
+1700
+],
+"6340": [
+1700,
+1140
+],
+"6376": [
+1700,
+1034
+],
+"6421": [
+1700,
+1029
+],
+"6379": [
+1700,
+1124
+],
+"6467": [
+1348,
+1700
+],
+"6475": [
+1196,
+1700
+],
+"6414": [
+1700,
+1015
+],
+"6333": [
+1700,
+1002
+],
+"6477": [
+1495,
+1700
+],
+"6423": [
+1700,
+1176
+],
+"6343": [
+1700,
+1149
+],
+"6478": [
+1224,
+1700
+],
+"6389": [
+1700,
+1028
+],
+"6445": [
+1200,
+1700
+],
+"6393": [
+1700,
+1079
+],
+"6337": [
+1700,
+1130
+],
+"6426": [
+1700,
+1146
+],
+"6397": [
+1700,
+1109
+],
+"6474": [
+1700,
+1205
+],
+"6465": [
+1102,
+1700
+],
+"6413": [
+1700,
+1013
+],
+"6489": [
+1265,
+1700
+],
+"6349": [
+1700,
+1022
+],
+"6460": [
+1266,
+1700
+],
+"6390": [
+1700,
+1025
+],
+"6334": [
+1700,
+988
+],
+"6448": [
+1672,
+1700
+],
+"6392": [
+1700,
+1141
+],
+"6412": [
+1700,
+1195
+],
+"6373": [
+1700,
+1017
+],
+"6419": [
+1700,
+1016
+],
+"6362": [
+1700,
+1029
+],
+"6458": [
+1207,
+1700
+],
+"6402": [
+1700,
+1070
+],
+"6398": [
+1700,
+1025
+],
+"6459": [
+1257,
+1700
+],
+"6420": [
+1700,
+1133
+],
+"6382": [
+1700,
+1031
+],
+"6461": [
+1700,
+1333
+],
+"6486": [
+1213,
+1700
+],
+"6444": [
+1298,
+1700
+],
+"6409": [
+1700,
+1143
+],
+"6435": [
+1700,
+852
+],
+"6361": [
+1700,
+1096
+],
+"6375": [
+1700,
+1022
+],
+"6442": [
+1652,
+1700
+],
+"6484": [
+1389,
+1700
+],
+"6479": [
+1316,
+1700
+],
+"6335": [
+1700,
+1165
+],
+"6416": [
+1700,
+1028
+],
+"6490": [
+1159,
+1700
+],
+"6418": [
+1700,
+1006
+],
+"6408": [
+1700,
+1019
+],
+"6449": [
+1700,
+1022
+],
+"6456": [
+1352,
+1700
+],
+"6388": [
+1700,
+1014
+],
+"6366": [
+1700,
+1044
+],
+"6347": [
+1700,
+1036
+],
+"6440": [
+1362,
+1700
+],
+"6357": [
+1700,
+1225
+],
+"6485": [
+1700,
+1141
+],
+"6363": [
+1700,
+1034
+],
+"6358": [
+1700,
+1036
+],
+"6410": [
+1700,
+1012
+],
+"6394": [
+1700,
+1029
+],
+"6405": [
+1700,
+1147
+],
+"6476": [
+1700,
+1462
+],
+"6396": [
+1700,
+1029
+],
+"6348": [
+1700,
+1027
+],
+"6447": [
+1188,
+1700
+],
+"6430": [
+1280,
+1700
+],
+"6381": [
+1700,
+971
+],
+"6453": [
+1222,
+1700
+],
+"6385": [
+1700,
+1082
+],
+"6407": [
+1700,
+1010
+],
+"6353": [
+1700,
+1015
+],
+"6429": [
+1275,
+1700
+],
+"6339": [
+1700,
+1138
+],
+"6434": [
+1700,
+753
+],
+"6406": [
+1700,
+1018
+],
+"6368": [
+1700,
+1033
+],
+"6433": [
+1700,
+519
+],
+"6364": [
+1700,
+999
+],
+"6369": [
+1700,
+1052
+],
+"6451": [
+1700,
+1208
+],
+"6488": [
+1700,
+1038
+],
+"6354": [
+1700,
+1025
+],
+"6374": [
+1700,
+1014
+],
+"6365": [
+1700,
+1025
+],
+"6355": [
+1700,
+1021
+],
+"6352": [
+1700,
+1023
+],
+"6417": [
+1700,
+1068
+],
+"6387": [
+1700,
+1046
+],
+"6431": [
+1110,
+1700
+],
+"6427": [
+1700,
+1214
+],
+"6487": [
+1700,
+1096
+],
+"6371": [
+1700,
+1023
+],
+"6480": [
+1700,
+1107
+],
+"6473": [
+1393,
+1700
+],
+"6457": [
+1350,
+1700
+],
+"6342": [
+1700,
+1527
+],
+"6411": [
+1700,
+1018
+],
+"6464": [
+1276,
+1700
+],
+"6350": [
+1700,
+1031
+],
+"6338": [
+1700,
+1112
+],
+"6351": [
+1700,
+1033
+],
+"6400": [
+1700,
+1019
+],
+"6463": [
+1700,
+1007
+],
+"6450": [
+1700,
+1517
+],
+"6446": [
+1371,
+1700
+],
+"6403": [
+1700,
+1035
+],
+"6455": [
+1301,
+1700
+]
+}
+}

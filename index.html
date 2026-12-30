@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Recipes from Denny's Kitchen</title>
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="description" content="A family cookbook of handwritten recipes.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Mulish:wght@400..900&display=swap">
+<style>
+:root{--bg:#f4f1eb;--ink:#211d1b;--soft:#4d4541;--line:#dcd2c6;--mark:#f0dfc8;--link:#2c6464;--night:#211d1b}
+*{box-sizing:border-box;min-width:0}
+body{color-scheme:light;margin:0;background:var(--bg);color:var(--ink);font:560 17.5px/1.55 Mulish,Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Gilda Display",Georgia,serif;font-weight:400;-webkit-text-stroke:.018em;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,52px)}h2{font-size:28px}h3{font-size:21px;margin:28px 0 8px}
+p{margin:0 0 12px}a{color:var(--link)}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.in{max-width:1180px;margin:auto;padding-inline:max(16px,4vw)}
+.band{color:var(--night);padding-block:clamp(24px,4vw,44px)}.band a{color:var(--night)}
+.y{background:#cf7c76}.p{background:#bf996a}.b{background:#689d9d}
+.band{border-bottom:6px solid}.band.y{background:var(--bg);border-color:#cf7c76}.band.p{background:var(--bg);border-color:#bf996a}.band.b{background:var(--bg);border-color:#689d9d}
+.cover{overflow:hidden}.cover .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px;align-items:center}
+.cover p{margin:14px 0 0;font-size:19px;max-width:30ch}
+.cover .ed{font:400 24px/1.2 "Gilda Display",Georgia,serif;-webkit-text-stroke:.018em;margin-top:8px}
+.pile{display:grid;grid-template-columns:minmax(0,1409fr) minmax(0,667fr);gap:12px}
+.pile img{width:100%;height:100%;object-fit:cover;border:5px solid #fff;border-radius:3px;box-shadow:0 6px 16px #211d1b44}
+.pile img:first-child{grid-row:span 2}
+.tools{padding-block:24px 0}
+.tools label{display:block;font-weight:800;margin-bottom:6px}
+.tools input{width:100%;max-width:560px;min-height:50px;font:inherit;padding:0 16px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.jump button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:0;border-radius:22px;color:var(--night);cursor:pointer}
+.cats{padding-block:28px 56px;display:grid;gap:40px}
+.cat{scroll-margin-top:16px}
+.cat h2{padding:8px 16px;color:var(--night);border-radius:4px;margin-bottom:6px}
+.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.rows a{display:grid;grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.th{width:104px;height:72px;border-radius:3px;background:var(--line) url(thumbs.jpg) 0 0/1248px auto}
+.rows b{font:400 21px/1.2 "Gilda Display",Georgia,serif;-webkit-text-stroke:.022em;display:block}.rows a:hover b{text-decoration:underline}
+.rows span span{color:var(--soft)}
+.back{display:inline-flex;align-items:center;min-height:44px}
+.band .note{margin:10px 0 0;font-size:18px}
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:36px;align-items:start}
+.pics{display:grid;gap:18px}
+figure{margin:0}figcaption{color:var(--soft);font-size:15px;margin-top:6px}
+.pics button{all:unset;cursor:zoom-in;display:block;width:100%}.pics button:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.pics img{width:100%;height:auto;border-radius:4px;border:1px solid var(--line);background:var(--line)}
+.txt>h3:first-child{margin-top:0}
+.txt h4{font-size:17px;margin:16px 0 2px}
+.ing{list-style:none;padding:0;margin:0}.ing li{padding:7px 0;border-bottom:1px solid var(--line)}
+ol{padding-left:26px;margin:0}ol li{padding:5px 0 5px 4px}ol li::marker{font-weight:800}
+mark{background:var(--mark);color:inherit;padding:0 3px;border-radius:2px}i{font-style:normal;color:var(--soft)}
+.notes{padding-left:20px;margin:0}.notes li{margin:6px 0}
+.chk{margin-top:32px;border:2px solid var(--mark);border-radius:6px;padding:16px 18px}
+.chk h3{margin:0 0 8px}.chk ul{margin:0;padding-left:20px}.chk li{margin:6px 0}
+.safe{margin-top:32px;background:#f6dedb;color:var(--night);border-radius:6px;padding:16px 18px}.safe h3{margin:0 0 8px}.safe p{margin:0}.safe a{color:var(--night)}
+.key{color:var(--soft);font-size:15px;margin:0}
+.see a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px}
+.qs{padding-block:28px 56px;max-width:820px}.qs h2{font-size:22px;margin:26px 0 4px}.qs ul{margin:0;padding-left:20px}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:1px solid var(--line);padding-block:14px 40px}
+.nav a{display:inline-flex;align-items:center;min-height:44px}
+dialog{border:0;padding:0;width:100vw;height:100%;max-width:none;max-height:none;background:#211d1b;overflow:auto}
+dialog img{width:max(100%,900px);max-width:none}
+dialog button{position:fixed;top:12px;right:12px;font:700 16px Mulish,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#fff;color:#211d1b;cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:760px){.rows{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.cover .in{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media(max-width:640px){.cover .in,.pg{grid-template-columns:minmax(0,1fr)}.pile{grid-template-columns:repeat(2,minmax(0,1fr))}.pile img:first-child{grid-row:auto;grid-column:span 2}}
+</style></head><body>
+<main id="home">
+<header class="band y cover"><div class="in"><div><h1>Recipes from Denny's Kitchen</h1><p class="ed">First Edition</p><p>Collected throughout the years, now shared with you!</p></div>
+<div class="pile"><img src="header/birthday.jpg" width="1300" height="923" alt="Someone laughing in the kitchen beside a strawberry birthday cake with lit candles"><img src="header/puppy.jpg" width="900" height="675" alt="Someone in an armchair holding a golden puppy while an older dog looks on"><img src="header/apple-dumplins.jpg" width="900" height="675" alt="Handwritten Apple Dumplin's recipe card"></div></div></header>
+<div class="in tools"><label for="find">Find a recipe</label><input id="find" type="search" placeholder="Name, ingredient or person" autocomplete="off"><div class="jump" id="jump"></div></div>
+<div class="in cats"><div id="list" class="cats" style="padding:0"><p>Loading the recipes…</p></div><p id="none" hidden>No recipe matches that. Try one ingredient or a shorter word.</p>
+<p class="key">Abbreviations are spelled out; otherwise the wording and spelling are as written on the cards. Words in [brackets] were added to make a step clear, and a <mark>?</mark> marks something hard to read. <a href="#open-questions">See all the open questions</a></p></div>
+</main>
+<main id="page" hidden></main>
+<dialog id="zoom" aria-label="Enlarged original"><img alt=""><button>Close</button></dialog>
+<script>{
+const $=i=>document.getElementById(i),z=$('zoom'),C=['b','y','p'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const rich=s=>esc(s).replace(/\[\?\]/g,'<mark>?</mark>').replace(/\[[^\]]+\]/g,m=>`<i>${m}</i>`);
+const li=a=>a.map(s=>`<li>${rich(s)}</li>`).join('');
+const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'');
+let B=[],S={},cats=[],by={},Y=0;
+const col=c=>C[cats.indexOf(c)%3];
+const text=e=>{
+ const ing=e.ing.some(g=>g[1].length)?`<h3>Ingredients</h3>`+e.ing.map(g=>(g[0]?`<h4>${rich(g[0])}</h4>`:'')+`<ul class="ing">${li(g[1])}</ul>`).join(''):'';
+ return ing+`<h3>Directions</h3>`+(e.steps.length?(e.steps.length>1?`<ol>${li(e.steps)}</ol>`:`<p>${rich(e.steps[0])}</p>`):'<p>None are written on the card.</p>')
+ +(e.notes.length?`<h3>Notes</h3><ul class="notes">${li(e.notes)}</ul>`:'')};
+const links=(h,a)=>a.length?`<h3>${h}</h3><p class="see">${a.map(i=>`<a href="#${i}">${esc(by[i].t)}</a>`).join('')}</p>`:'';
+const recipe=e=>{
+ const n=B.indexOf(e),a=B[n-1],b=B[n+1],P=e.photos;
+ return `<header class="band ${col(e.c)}"><div class="in"><a class="back" href="#contents">Contents</a><h1>${esc(e.t)}</h1><p class="note">${esc(e.c)}${e.frm?'. From '+esc(e.frm):''}${e.makes?'. '+rich(e.makes):''}</p></div></header>
+<div class="in"><div class="pg"><div class="pics">${P.map((p,i)=>`<figure><button aria-label="Enlarge photo ${i+1}"><img src="photos/${p}.jpg" width="${S[p][0]}" height="${S[p][1]}" alt="Original handwritten recipe for ${esc(e.t)}, photo ${i+1} of ${P.length}"></button><figcaption>${P.length>1?`Photo ${i+1} of ${P.length}. `:''}${i?'':'Tap to enlarge.'}</figcaption></figure>`).join('')}</div>
+<div class="txt">${text(e)}
+${e.safe?`<div class="safe"><h3>Safety note, not on the card</h3><p>${esc(e.safe[0])} <a href="${e.safe[1]}">Read the guidance</a></p></div>`:''}
+${e.check.length?`<div class="chk"><h3>To check</h3><ul>${li(e.check)}</ul></div>`:''}
+${links('Other copies of this recipe',e.copies)}${links('See also',e.see)}</div></div>
+<nav class="nav">${a?`<a href="#${a.id}">Previous: ${esc(a.t)}</a>`:'<span></span>'}${b?`<a href="#${b.id}">Next: ${esc(b.t)}</a>`:''}</nav></div>`};
+const questions=()=>{const L=B.filter(e=>e.check.length);
+ return `<header class="band y"><div class="in"><a class="back" href="#contents">Contents</a><h1>Open questions</h1><p class="note">Parts that are hard to read or missing on the cards</p></div></header><div class="in qs">${L.map(e=>`<h2><a href="#${e.id}">${esc(e.t)}</a></h2><ul>${li(e.check)}</ul>`).join('')}</div>`};
+const show=()=>{
+ const id=location.hash.slice(1),e=by[id],home=!e&&id!=='open-questions';
+ if(!$('home').hidden)Y=scrollY;
+ $('home').hidden=!home;$('page').hidden=home;
+ $('page').innerHTML=home?'':e?recipe(e):questions();
+ scrollTo(0,home?Y:0)};
+const filter=()=>{const w=plain($('find').value).split(/\s+/).filter(Boolean);let any=0;
+ document.querySelectorAll('.cat').forEach(s=>{let n=0;s.querySelectorAll('a').forEach(a=>{const ok=w.every(x=>by[a.hash.slice(1)].key.includes(x));a.hidden=!ok;n+=ok});s.hidden=!n;any+=n});
+ $('none').hidden=!!any;$('jump').hidden=!!w.length};
+fetch('book.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+ B=d.recipes;S=d.size;cats=[...new Set(B.map(e=>e.c))];
+ B.forEach(e=>{by[e.id]=e;e.key=plain([e.t,e.alt,e.c,e.frm,...e.ing.flat(3)].join(' '))});
+ $('jump').innerHTML=cats.map((c,i)=>`<button class="${col(c)}" data-i="${i}">${esc(c)}</button>`).join('');
+ $('list').innerHTML=cats.map((c,i)=>`<section class="cat" id="cat${i}"><h2 class="${col(c)}">${esc(c)}</h2><div class="rows">${B.filter(e=>e.c===c).map(e=>`<a href="#${e.id}"><span class="th" style="background-position:${-104*e.th[0]}px ${-72*e.th[1]}px"></span><span><b>${esc(e.t)}</b>${e.frm?`<span>From ${esc(e.frm)}</span>`:''}</span></a>`).join('')}</div></section>`).join('');
+ $('jump').onclick=v=>{const b=v.target.closest('button');b&&$('cat'+b.dataset.i).scrollIntoView()};
+ $('find').addEventListener('input',filter);filter();addEventListener('hashchange',show);show();
+}).catch(()=>{$('list').innerHTML='<p>The recipes did not load. Please refresh the page.</p>'});
+$('page').addEventListener('click',v=>{const b=v.target.closest('.pics button');if(!b)return;const i=b.querySelector('img'),t=z.querySelector('img');t.src=i.src;t.alt=i.alt;z.showModal();z.scrollTo(0,0)});
+z.addEventListener('click',()=>z.close());
+}</script></body></html>
